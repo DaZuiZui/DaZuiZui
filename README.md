@@ -39,7 +39,7 @@ From      China
 Base      Hong Kong
 Route     Harbin -> Shenyang -> Hong Kong -> Shenzhen -> Beijing -> Shenzhen
 Stack     Java, Spring Boot, Spring Cloud, Vue
-Focus     Open source, developer tools, education systems, data systems
+Focus     IoTDB, Rolldown, Markstream Vue, TsFile
 Life      Games, reptile pets, quiet indoor time
 Dream     Become a zookeeper someday
 ```
@@ -52,8 +52,8 @@ I taught myself programming since junior high school. Nice to meet you here.
 
 ## Current Signals
 
-- Team: [Vue Vine](https://github.com/vue-vine) team member
-- Open source: Love [Apache IoTDB](https://github.com/apache/iotdb)
+- Teams: [Vue Vine](https://github.com/vue-vine) team member, [lov-team](https://github.com/lov-team)
+- Open source: [apache/iotdb](https://github.com/apache/iotdb), [rolldown/rolldown](https://github.com/rolldown/rolldown), [Simon-He95/markstream-vue](https://github.com/Simon-He95/markstream-vue), [apache/tsfile](https://github.com/apache/tsfile)
 - Main stack: Java, Spring Boot, Spring Cloud, Vue, JavaScript, Python
 - Languages: English, Chinese, a little Japanese, Cantonese still loading
 - Contact: [y51288033@outlook.com](mailto:y51288033@outlook.com)
