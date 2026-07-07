@@ -1,0 +1,15 @@
+<svg width="1200" height="140" viewBox="0 0 1200 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footerBg" x1="0" y1="0" x2="1200" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#312e81" />
+      <stop offset="0.52" stop-color="#0ea5e9" />
+      <stop offset="1" stop-color="#020617" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="140" rx="28" fill="#020617" />
+  <path d="M0 32C135 76 255 82 407 52C579 18 702 12 867 54C974 82 1080 86 1200 52V140H0V32Z" fill="url(#footerBg)" fill-opacity="0.88" />
+  <path d="M0 72C162 105 318 104 472 78C631 51 782 50 941 84C1031 104 1112 106 1200 86V140H0V72Z" fill="#020617" fill-opacity="0.28" />
+  <text x="600" y="98" text-anchor="middle" fill="#e0f2fe" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700" letter-spacing="3">
+    THANKS FOR VISITING
+  </text>
+</svg>
