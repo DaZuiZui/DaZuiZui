@@ -51,26 +51,16 @@
 | Languages | Chinese · English · A little Japanese · Learning Cantonese |
 | Contact | [Email](mailto:y51288033@outlook.com) · [GitHub](https://github.com/DaZuiZui) · [X](https://x.com/Dazui0225) |
 
-## Open Source & Community
-
-| Project / Community | Relationship | Verified work |
-| --- | --- | --- |
-| [Vue Vine](https://github.com/vue-vine) | Team member | Building in the Vue ecosystem |
-| [DaZuiZui/ZuiOJ](https://github.com/DaZuiZui/ZuiOJ) | Creator | Open-source online judge built with Spring Boot, Spring Cloud, and Vue |
-| [vuejs/core](https://github.com/vuejs/core) | Contributor | [compiler-core fix: avoid leaking slot branch keys (#15051)](https://github.com/vuejs/core/pull/15051) |
-| [apache/iotdb](https://github.com/apache/iotdb) | Contributor | Merged work on SQL aliases, NEXT fill, window functions, and query semantics: [#17645](https://github.com/apache/iotdb/pull/17645), [#17706](https://github.com/apache/iotdb/pull/17706), [#17810](https://github.com/apache/iotdb/pull/17810), [#17843](https://github.com/apache/iotdb/pull/17843), [#17960](https://github.com/apache/iotdb/pull/17960) |
-| [Simon-He95/markstream-vue](https://github.com/Simon-He95/markstream-vue) | Contributor | Merged fixes across streaming Markdown rendering, HTML handling, live previews, and code blocks: [contribution history](https://github.com/Simon-He95/markstream-vue/pulls?q=is%3Apr+is%3Amerged+author%3ADaZuiZui) |
-
 ## Projects & Ecosystems
 
-| Project | Relationship | Focus | Signal |
-| --- | --- | --- | --- |
-| [DaZuiZui/ZuiOJ](https://github.com/DaZuiZui/ZuiOJ) | Creator | Online judge platform · Java / Spring Cloud / Vue | ![Stars](https://img.shields.io/github/stars/DaZuiZui/ZuiOJ?style=flat-square&label=stars) ![Forks](https://img.shields.io/github/forks/DaZuiZui/ZuiOJ?style=flat-square&label=forks) |
-| [vuejs/core](https://github.com/vuejs/core) | Contributor | Vue compiler and runtime · TypeScript | ![Stars](https://img.shields.io/github/stars/vuejs/core?style=flat-square&label=stars) ![Forks](https://img.shields.io/github/forks/vuejs/core?style=flat-square&label=forks) |
-| [apache/iotdb](https://github.com/apache/iotdb) | Contributor | Time-series database and SQL engine · Java | ![Stars](https://img.shields.io/github/stars/apache/iotdb?style=flat-square&label=stars) ![Forks](https://img.shields.io/github/forks/apache/iotdb?style=flat-square&label=forks) |
-| [Simon-He95/markstream-vue](https://github.com/Simon-He95/markstream-vue) | Contributor | Streaming Markdown rendering for AI apps · Vue | ![Stars](https://img.shields.io/github/stars/Simon-He95/markstream-vue?style=flat-square&label=stars) ![Forks](https://img.shields.io/github/forks/Simon-He95/markstream-vue?style=flat-square&label=forks) |
-| [rolldown/rolldown](https://github.com/rolldown/rolldown) | Following / learning | Rust bundler for JavaScript and TypeScript | ![Stars](https://img.shields.io/github/stars/rolldown/rolldown?style=flat-square&label=stars) ![Forks](https://img.shields.io/github/forks/rolldown/rolldown?style=flat-square&label=forks) |
-| [apache/tsfile](https://github.com/apache/tsfile) | Following / learning | Time-series file format · Java | ![Stars](https://img.shields.io/github/stars/apache/tsfile?style=flat-square&label=stars) ![Forks](https://img.shields.io/github/forks/apache/tsfile?style=flat-square&label=forks) |
+| Project | Focus | Signal |
+| --- | --- | --- |
+| [DaZuiZui/ZuiOJ](https://github.com/DaZuiZui/ZuiOJ) | Online judge platform · Java / Spring Cloud / Vue | ![Stars](https://img.shields.io/github/stars/DaZuiZui/ZuiOJ?style=flat-square&label=stars) ![Forks](https://img.shields.io/github/forks/DaZuiZui/ZuiOJ?style=flat-square&label=forks) |
+| [vuejs/core](https://github.com/vuejs/core) | Vue compiler and runtime · TypeScript | ![Stars](https://img.shields.io/github/stars/vuejs/core?style=flat-square&label=stars) ![Forks](https://img.shields.io/github/forks/vuejs/core?style=flat-square&label=forks) |
+| [apache/iotdb](https://github.com/apache/iotdb) | Time-series database and SQL engine · Java | ![Stars](https://img.shields.io/github/stars/apache/iotdb?style=flat-square&label=stars) ![Forks](https://img.shields.io/github/forks/apache/iotdb?style=flat-square&label=forks) |
+| [Simon-He95/markstream-vue](https://github.com/Simon-He95/markstream-vue) | Streaming Markdown rendering for AI apps · Vue | ![Stars](https://img.shields.io/github/stars/Simon-He95/markstream-vue?style=flat-square&label=stars) ![Forks](https://img.shields.io/github/forks/Simon-He95/markstream-vue?style=flat-square&label=forks) |
+| [rolldown/rolldown](https://github.com/rolldown/rolldown) | Rust bundler for JavaScript and TypeScript | ![Stars](https://img.shields.io/github/stars/rolldown/rolldown?style=flat-square&label=stars) ![Forks](https://img.shields.io/github/forks/rolldown/rolldown?style=flat-square&label=forks) |
+| [apache/tsfile](https://github.com/apache/tsfile) | Time-series file format · Java | ![Stars](https://img.shields.io/github/stars/apache/tsfile?style=flat-square&label=stars) ![Forks](https://img.shields.io/github/forks/apache/tsfile?style=flat-square&label=forks) |
 
 ## Tech Stack
 
