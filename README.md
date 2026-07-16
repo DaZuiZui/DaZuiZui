@@ -69,7 +69,7 @@ I taught myself programming since junior high school. Nice to meet you here.
 
 | Project | What it is | Stack | Signal |
 | --- | --- | --- | --- |
-| [vuejs/core](https://github.com/vuejs/core) | The progressive JavaScript framework | TypeScript | [Merged contribution #15051](https://github.com/vuejs/core/pull/15051) |
+| [vuejs/core](https://github.com/vuejs/core) | The progressive JavaScript framework | TypeScript | ![Stars](https://img.shields.io/github/stars/vuejs/core?style=flat-square&label=stars) ![Forks](https://img.shields.io/github/forks/vuejs/core?style=flat-square&label=forks) |
 | [apache/iotdb](https://github.com/apache/iotdb) | Apache IoTDB | Java | ![Stars](https://img.shields.io/github/stars/apache/iotdb?style=flat-square&label=stars) ![Forks](https://img.shields.io/github/forks/apache/iotdb?style=flat-square&label=forks) |
 | [rolldown/rolldown](https://github.com/rolldown/rolldown) | Fast Rust bundler for JavaScript/TypeScript with Rollup-compatible API | Rust | ![Stars](https://img.shields.io/github/stars/rolldown/rolldown?style=flat-square&label=stars) ![Forks](https://img.shields.io/github/forks/rolldown/rolldown?style=flat-square&label=forks) |
 | [Simon-He95/markstream-vue](https://github.com/Simon-He95/markstream-vue) | Multi-framework streaming Markdown renderers for AI apps | Vue | ![Stars](https://img.shields.io/github/stars/Simon-He95/markstream-vue?style=flat-square&label=stars) ![Forks](https://img.shields.io/github/forks/Simon-He95/markstream-vue?style=flat-square&label=forks) |
