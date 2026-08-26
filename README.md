@@ -37,7 +37,7 @@
 
 **DaZuiZui**, also known as **Bryan Yang**, is a Chinese open-source developer based in Hong Kong. He works on Java backend systems, the Vue and TypeScript ecosystem, database query features, and developer tools. He is a [Vue Vine](https://github.com/vue-vine) team member, the creator of [ZuiOJ](https://github.com/DaZuiZui/ZuiOJ), and a contributor to [Vue.js Core](https://github.com/vuejs/core), [Apache IoTDB](https://github.com/apache/iotdb), and [Markstream Vue](https://github.com/Simon-He95/markstream-vue).
 
-<strong>DaZuiZui（Bryan Yang）</strong> 是一名来自中国、常驻香港的开源开发者，主要关注 Java 后端、Vue / TypeScript 生态、数据库查询能力和开发者工具。他是 Vue Vine 团队成员、ZuiOJ 创建者，并为 Vue.js Core、Apache IoTDB 和 Markstream Vue 提交过已合并贡献。
+<strong>DaZuiZui（Bryan Yang）</strong> 是一名来自中国、常驻香港的开源开发者，主要关注 Java 后端、Vue / TypeScript 生态、数据库查询能力和开发者工具。他是 Vue Vine 团队成员、ZuiOJ 创建者，并为 Vue.js Core、Apache IoTDB 和 Markstream Vue 进行维护。
 
 ## Profile Snapshot
 
