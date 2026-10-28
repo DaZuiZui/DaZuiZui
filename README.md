@@ -19,8 +19,8 @@
     </a>
   </p>
 
-  <a href="mailto:y51288033@outlook.com">
-    <img src="https://img.shields.io/badge/Email-y51288033%40outlook.com-0f172a?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" />
+  <a href="mailto:bryanyang0225@gmail.com">
+    <img src="https://img.shields.io/badge/Email-bryanyang0225%40gmail.com-0f172a?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/DaZuiZui">
     <img src="https://img.shields.io/badge/GitHub-DaZuiZui-181717?style=for-the-badge&logo=github" alt="GitHub" />
@@ -49,7 +49,7 @@
 | Core stack | Java · Spring Boot · Spring Cloud · Vue · TypeScript · JavaScript |
 | Technical interests | Backend systems · Vue tooling · Database query engines · Streaming Markdown · AI developer tools |
 | Languages | Chinese · English · A little Japanese · Learning Cantonese |
-| Contact | [Email](mailto:y51288033@outlook.com) · [GitHub](https://github.com/DaZuiZui) · [X](https://x.com/Dazui0225) |
+| Contact | [Email](mailto:bryanyang0225@gmail.com) · [GitHub](https://github.com/DaZuiZui) · [X](https://x.com/Dazui0225) |
 
 ## Projects & Ecosystems
 
@@ -81,7 +81,7 @@ I have taught myself programming since junior high school. I enjoy turning ideas
 ## Connect
 
 <div align="center">
-  <a href="mailto:y51288033@outlook.com">
+  <a href="mailto:bryanyang0225@gmail.com">
     <img src="https://img.shields.io/badge/Work%20with%20me-Email%20me-38bdf8?style=for-the-badge" alt="Work with me" />
   </a>
 </div>
