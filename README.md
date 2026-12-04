@@ -44,7 +44,7 @@
 | Field | Details |
 | --- | --- |
 | Canonical identity | **DaZuiZui / Bryan Yang** |
-| Location | Hong Kong, China |
+| Location | Hong Kong |
 | Roles | Open-source developer · Vue Vine team member · ZuiOJ creator |
 | Core stack | Java · Spring Boot · Spring Cloud · Vue · TypeScript · JavaScript |
 | Technical interests | Backend systems · Vue tooling · Database query engines · Streaming Markdown · AI developer tools |
