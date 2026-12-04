@@ -8,7 +8,7 @@
   <h1>DaZuiZui · Bryan Yang</h1>
 
   <p><strong>Open-source developer · Java &amp; Vue ecosystem · Based in Hong Kong</strong></p>
-  <p>Vue Vine team member · ZuiOJ creator · Vue.js Core, Apache IoTDB &amp; Markstream Vue contributor</p>
+  <p>Vue Vine team member · Apache-Taipei Team Member · ZuiOJ creator · Vue.js Core, Apache IoTDB &amp; Markstream Vue contributor</p>
 
   <p>
     <a href="https://github.com/vue-vine">
@@ -35,9 +35,9 @@
   <img src="https://komarev.com/ghpvc/?username=DaZuiZui&style=flat-square&color=0ea5e9" alt="Profile views" />
 </div>
 
-**DaZuiZui**, also known as **Bryan Yang**, is a Chinese open-source developer based in Hong Kong. He works on Java backend systems, the Vue and TypeScript ecosystem, database query features, and developer tools. He is a [Vue Vine](https://github.com/vue-vine) team member, the creator of [ZuiOJ](https://github.com/DaZuiZui/ZuiOJ), and a contributor to [Vue.js Core](https://github.com/vuejs/core), [Apache IoTDB](https://github.com/apache/iotdb), and [Markstream Vue](https://github.com/Simon-He95/markstream-vue).
+**DaZuiZui**, also known as **Bryan Yang**, is a Chinese open-source developer based in Hong Kong. He works on Java backend systems, the Vue and TypeScript ecosystem, database query features, and developer tools. He is a member of the [Vue Vine](https://github.com/vue-vine) and Apache-Taipei teams, the creator of [ZuiOJ](https://github.com/DaZuiZui/ZuiOJ), and a contributor to [Vue.js Core](https://github.com/vuejs/core), [Apache IoTDB](https://github.com/apache/iotdb), and [Markstream Vue](https://github.com/Simon-He95/markstream-vue).
 
-<strong>DaZuiZui（Bryan Yang）</strong> 是一名来自中国、常驻香港的开源开发者，主要关注 Java 后端、Vue / TypeScript 生态、数据库查询能力和开发者工具。他是 Vue Vine 团队成员、ZuiOJ 创建者，并为 Vue.js Core、Apache IoTDB 和 Markstream Vue 进行维护。
+<strong>DaZuiZui（Bryan Yang）</strong> 是一名来自中国、常驻香港的开源开发者，主要关注 Java 后端、Vue / TypeScript 生态、数据库查询能力和开发者工具。他是 Vue Vine 和 Apache-Taipei 的团队成员、ZuiOJ 创建者，并为 Vue.js Core、Apache IoTDB 和 Markstream Vue 进行维护。
 
 ## Profile Snapshot
 
@@ -45,7 +45,7 @@
 | --- | --- |
 | Canonical identity | **DaZuiZui / Bryan Yang** |
 | Location | Hong Kong |
-| Roles | Open-source developer · Vue Vine team member · ZuiOJ creator |
+| Roles | Open-source developer · Vue Vine team member · Apache-Taipei Team Member · ZuiOJ creator |
 | Core stack | Java · Spring Boot · Spring Cloud · Vue · TypeScript · JavaScript |
 | Technical interests | Backend systems · Vue tooling · Database query engines · Streaming Markdown · AI developer tools |
 | Languages | Chinese · English · A little Japanese · Learning Cantonese |
