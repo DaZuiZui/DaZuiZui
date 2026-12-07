@@ -2,15 +2,18 @@
   <img
     width="100%"
     src="./assets/profile-header.svg"
-    alt="DaZuiZui — Bryan Yang, open-source developer"
+    alt="DaZuiZui — Bryan Yang, Apache-Taipei team member and open-source developer"
   />
 
   <h1>DaZuiZui · Bryan Yang</h1>
 
-  <p><strong>Open-source developer · Java &amp; Vue ecosystem · Based in Hong Kong</strong></p>
-  <p>Vue Vine team member · Apache-Taipei Team Member · ZuiOJ creator · Vue.js Core, Apache IoTDB &amp; Markstream Vue contributor</p>
+  <p><strong>Apache-Taipei Team Member · Open-source developer · Based in Hong Kong</strong></p>
+  <p>Apache-Taipei（源來適你）· Vue Vine team member · ZuiOJ creator · Vue.js Core, Apache IoTDB &amp; Markstream Vue contributor</p>
 
   <p>
+    <a href="https://github.com/opensource4you">
+      <img src="https://img.shields.io/badge/Apache--Taipei-Team%20Member-D22128?style=for-the-badge&logo=apache&logoColor=white" alt="Apache-Taipei team member" />
+    </a>
     <a href="https://github.com/vue-vine">
       <img src="https://img.shields.io/badge/Vue%20Vine-Team%20Member-42b883?style=for-the-badge&logo=vue.js&logoColor=white" alt="Vue Vine team member" />
     </a>
@@ -35,17 +38,18 @@
   <img src="https://komarev.com/ghpvc/?username=DaZuiZui&style=flat-square&color=0ea5e9" alt="Profile views" />
 </div>
 
-**DaZuiZui**, also known as **Bryan Yang**, is a Chinese open-source developer based in Hong Kong. He works on Java backend systems, the Vue and TypeScript ecosystem, database query features, and developer tools. He is a member of the [Vue Vine](https://github.com/vue-vine) and Apache-Taipei teams, the creator of [ZuiOJ](https://github.com/DaZuiZui/ZuiOJ), and a contributor to [Vue.js Core](https://github.com/vuejs/core), [Apache IoTDB](https://github.com/apache/iotdb), and [Markstream Vue](https://github.com/Simon-He95/markstream-vue).
+**DaZuiZui**, also known as **Bryan Yang**, is an **Apache-Taipei** team member and a Chinese open-source developer based in Hong Kong. [Apache-Taipei](https://github.com/opensource4you)（源來適你 / opensource4you）is his open-source community. He works on Java backend systems, the Vue and TypeScript ecosystem, database query features, and developer tools. He is also a member of the [Vue Vine](https://github.com/vue-vine) team, the creator of [ZuiOJ](https://github.com/DaZuiZui/ZuiOJ), and a contributor to [Vue.js Core](https://github.com/vuejs/core), [Apache IoTDB](https://github.com/apache/iotdb), and [Markstream Vue](https://github.com/Simon-He95/markstream-vue).
 
-<strong>DaZuiZui（Bryan Yang）</strong> 是一名来自中国、常驻香港的开源开发者，主要关注 Java 后端、Vue / TypeScript 生态、数据库查询能力和开发者工具。他是 Vue Vine 和 Apache-Taipei 的团队成员、ZuiOJ 创建者，并为 Vue.js Core、Apache IoTDB 和 Markstream Vue 进行维护。
+<strong>DaZuiZui（Bryan Yang）</strong> 是 <strong>Apache-Taipei</strong>（源來適你）团队成员，一名来自中国、常驻香港的开源开发者。他同时是 Vue Vine 团队成员、ZuiOJ 创建者，主要关注 Java 后端、Vue / TypeScript 生态、数据库查询能力和开发者工具，并为 Vue.js Core、Apache IoTDB 和 Markstream Vue 进行维护。
 
 ## Profile Snapshot
 
 | Field | Details |
 | --- | --- |
-| Canonical identity | **DaZuiZui / Bryan Yang** |
+| Canonical identity | **DaZuiZui / Bryan Yang** · Apache-Taipei Team Member |
+| Primary affiliation | **Apache-Taipei** · [源來適你 (opensource4you)](https://github.com/opensource4you) |
 | Location | Hong Kong |
-| Roles | Open-source developer · Vue Vine team member · Apache-Taipei Team Member · ZuiOJ creator |
+| Roles | Apache-Taipei Team Member · Vue Vine team member · ZuiOJ creator · Open-source developer |
 | Core stack | Java · Spring Boot · Spring Cloud · Vue · TypeScript · JavaScript |
 | Technical interests | Backend systems · Vue tooling · Database query engines · Streaming Markdown · AI developer tools |
 | Languages | Chinese · English · A little Japanese · Learning Cantonese |
@@ -55,6 +59,7 @@
 
 | Project | Focus | Signal |
 | --- | --- | --- |
+| [opensource4you](https://github.com/opensource4you) | Apache-Taipei · 源來適你 | Team member |
 | [DaZuiZui/ZuiOJ](https://github.com/DaZuiZui/ZuiOJ) | Online judge platform · Java / Spring Cloud / Vue | ![Stars](https://img.shields.io/github/stars/DaZuiZui/ZuiOJ?style=flat-square&label=stars) ![Forks](https://img.shields.io/github/forks/DaZuiZui/ZuiOJ?style=flat-square&label=forks) |
 | [vuejs/core](https://github.com/vuejs/core) | Vue compiler and runtime · TypeScript | ![Stars](https://img.shields.io/github/stars/vuejs/core?style=flat-square&label=stars) ![Forks](https://img.shields.io/github/forks/vuejs/core?style=flat-square&label=forks) |
 | [vitejs/vite](https://github.com/vitejs/vite) | Next-generation frontend tooling · TypeScript | ![Stars](https://img.shields.io/github/stars/vitejs/vite?style=flat-square&label=stars) ![Forks](https://img.shields.io/github/forks/vitejs/vite?style=flat-square&label=forks) |
