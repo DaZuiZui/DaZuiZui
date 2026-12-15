@@ -1,119 +1,66 @@
-<div align="center">
-  <img
-    width="100%"
-    src="./assets/profile-header.svg"
-    alt="DaZuiZui — Bryan Yang, Apache-Taipei team member and open-source developer"
-  />
+![Hong Kong’s Victoria Harbour at sunset, with a red-sailed junk and the city skyline](./assets/victoria-harbour.png)
 
-  <h1>DaZuiZui · Bryan Yang</h1>
+# DaZuiZui (Bryan Yang)
 
-  <p><strong>Apache-Taipei Team Member · Open-source developer · Based in Hong Kong</strong></p>
-  <p>Apache-Taipei（源來適你）· Vue Vine team member · ZuiOJ creator · Vue.js Core, Apache IoTDB &amp; Markstream Vue contributor</p>
+I work on time-series queries in **Apache IoTDB**, data integration in **Apache SeaTunnel**, and storage libraries in **Apache TsFile**. My frontend contributions span the **Vue.js** compiler and runtime and the **Vite** module runner.
 
-  <p>
-    <a href="https://github.com/opensource4you">
-      <img src="https://img.shields.io/badge/Apache--Taipei-Team%20Member-D22128?style=for-the-badge&logo=apache&logoColor=white" alt="Apache-Taipei team member" />
-    </a>
-    <a href="https://github.com/vue-vine">
-      <img src="https://img.shields.io/badge/Vue%20Vine-Team%20Member-42b883?style=for-the-badge&logo=vue.js&logoColor=white" alt="Vue Vine team member" />
-    </a>
-    <a href="https://github.com/DaZuiZui/ZuiOJ">
-      <img src="https://img.shields.io/badge/ZuiOJ-Creator-f97316?style=for-the-badge&logo=github&logoColor=white" alt="ZuiOJ creator" />
-    </a>
-  </p>
+I'm an open-source developer based in Hong Kong and a member of the [Apache-Taipei](https://github.com/opensource4you) and [Vue Vine](https://github.com/vue-vine) teams.
 
-  <a href="mailto:bryanyang0225@gmail.com">
-    <img src="https://img.shields.io/badge/Email-bryanyang0225%40gmail.com-0f172a?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/DaZuiZui">
-    <img src="https://img.shields.io/badge/GitHub-DaZuiZui-181717?style=for-the-badge&logo=github" alt="GitHub" />
-  </a>
-  <a href="https://x.com/Dazui0225">
-    <img src="https://img.shields.io/badge/X-Dazui0225-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-  </a>
+我是 **DaZuiZui（Bryan Yang）**，常驻香港的中国开源开发者，也是 Apache-Taipei（源來適你）和 Vue Vine 团队成员。我参与 Apache IoTDB 查询引擎、Apache SeaTunnel 数据连接器和 Apache TsFile 存储库的开发与维护，也参与 Vue 编译器、运行时及 Vite 模块执行器的开发。
 
-  <br />
-  <br />
+[bryanyang0225@gmail.com](mailto:bryanyang0225@gmail.com) · [GitHub](https://github.com/DaZuiZui) · [X @Dazui0225](https://x.com/Dazui0225)
 
-  <img src="https://komarev.com/ghpvc/?username=DaZuiZui&style=flat-square&color=0ea5e9" alt="Profile views" />
-</div>
+## Open-source projects
 
-**DaZuiZui**, also known as **Bryan Yang**, is an **Apache-Taipei** team member and a Chinese open-source developer based in Hong Kong. [Apache-Taipei](https://github.com/opensource4you)（源來適你 / opensource4you）is his open-source community. He works on Java backend systems, the Vue and TypeScript ecosystem, database query features, and developer tools. He is also a member of the [Vue Vine](https://github.com/vue-vine) team, the creator of [ZuiOJ](https://github.com/DaZuiZui/ZuiOJ), and a contributor to [Vue.js Core](https://github.com/vuejs/core), [Apache IoTDB](https://github.com/apache/iotdb), and [Markstream Vue](https://github.com/Simon-He95/markstream-vue).
+| Project | What I work on |
+| --- | --- |
+| [Apache IoTDB](https://github.com/apache/iotdb) | Develop SQL window functions and time-series analytics. Improve how JDBC and Python clients handle query results. |
+| [Apache SeaTunnel](https://github.com/apache/seatunnel) | Improve how IoTDB connectors split time ranges for parallel reads to avoid gaps and duplicate records. |
+| [Apache TsFile](https://github.com/apache/tsfile) | Improve metadata indexing and memory use in the C++ writer and row handling in the Python API. |
+| [Vue.js Core](https://github.com/vuejs/core) | Work on slot compilation and how KeepAlive caches components during asynchronous rendering. |
+| [Vite](https://github.com/vitejs/vite) | Improve dependency cycle detection when the module runner evaluates modules concurrently during server-side rendering. |
+| [Rolldown](https://github.com/rolldown/rolldown) | Work on built-in plugin metadata so build tools can explain what each plugin adds to a bundle. |
+| [Markstream Vue](https://github.com/Simon-He95/markstream-vue) | Improve streaming Markdown parsing and scroll stability as AI responses render. |
 
-<strong>DaZuiZui（Bryan Yang）</strong> 是 <strong>Apache-Taipei</strong>（源來適你）团队成员，一名来自中国、常驻香港的开源开发者。他同时是 Vue Vine 团队成员、ZuiOJ 创建者，主要关注 Java 后端、Vue / TypeScript 生态、数据库查询能力和开发者工具，并为 Vue.js Core、Apache IoTDB 和 Markstream Vue 进行维护。
-
-## Latest Merged Pull Requests
+## Merged pull requests · Last 3 days
 
 <!-- public-prs:start -->
 
-| Merged | Pull request | Title |
-| --- | --- | --- |
-| 2026-12-15 | [apache/tsfile#1238](https://github.com/apache/tsfile/pull/1238) | \[Python\] Fix AttributeError in RowRecord.add\_field() |
-| 2026-12-15 | [apache/seatunnel#13855](https://github.com/apache/seatunnel/pull/13855) | fix/iotdb-time-partition-bounds |
-| 2026-12-14 | [apache/tsfile#1229](https://github.com/apache/tsfile/pull/1229) | \[C++\] Read Java empty-device series by single-node path |
-| 2026-12-14 | [apache/iotdb#19637](https://github.com/apache/iotdb/pull/19637) | fix/python-tablet-duplicate-timestamps |
-| 2026-12-14 | [apache/iotdb#19640](https://github.com/apache/iotdb/pull/19640) | \[Python Client\] Preserve earlier query rows when calling SessionDataSet.next() |
+**2026-12-15**
+
+- [apache/iotdb#19645](https://github.com/apache/iotdb/pull/19645) · \[CLI\] Respect timestamp precision in custom time formats
+- [apache/tsfile#1238](https://github.com/apache/tsfile/pull/1238) · \[Python\] Fix AttributeError in RowRecord.add\_field()
+- [apache/seatunnel#13855](https://github.com/apache/seatunnel/pull/13855) · fix/iotdb-time-partition-bounds
+
+**2026-12-14**
+
+- [apache/tsfile#1229](https://github.com/apache/tsfile/pull/1229) · \[C++\] Read Java empty-device series by single-node path
+- [apache/iotdb#19637](https://github.com/apache/iotdb/pull/19637) · fix/python-tablet-duplicate-timestamps
+- [apache/iotdb#19640](https://github.com/apache/iotdb/pull/19640) · \[Python Client\] Preserve earlier query rows when calling SessionDataSet.next()
+- [apache/tsfile#1225](https://github.com/apache/tsfile/pull/1225) · Test the literal empty-device Bloom filter key in the C++ writer
+- [apache/tsfile#1223](https://github.com/apache/tsfile/pull/1223) · Fix C++ writer metadata growth on index build retries
+
+**2026-12-13**
+
+- [apache/tsfile#1227](https://github.com/apache/tsfile/pull/1227) · \[C++\] Handle empty device IDs in tree table queries
 
 <!-- Public PRs verified 2026-12 -->
 <!-- public-prs:end -->
 
-## Profile Snapshot
+[View all merged pull requests by DaZuiZui →](https://github.com/search?q=author%3ADaZuiZui+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests)
 
-| Field | Details |
-| --- | --- |
-| Canonical identity | **DaZuiZui / Bryan Yang** · Apache-Taipei Team Member |
-| Primary affiliation | **Apache-Taipei** · [源來適你 (opensource4you)](https://github.com/opensource4you) |
-| Location | Hong Kong |
-| Roles | Apache-Taipei Team Member · Vue Vine team member · ZuiOJ creator · Open-source developer |
-| Core stack | Java · Spring Boot · Spring Cloud · Vue · TypeScript · JavaScript |
-| Technical interests | Backend systems · Vue tooling · Database query engines · Streaming Markdown · AI developer tools |
-| Languages | Chinese · English · A little Japanese · Learning Cantonese |
-| Contact | [Email](mailto:bryanyang0225@gmail.com) · [GitHub](https://github.com/DaZuiZui) · [X](https://x.com/Dazui0225) |
+## Tech stack
 
-## Projects & Ecosystems
+<img width="560" src="https://skillicons.dev/icons?i=java,spring,vue,ts,js,vite,python,go,mysql,redis,docker,git,linux" alt="Java, Spring, Vue, TypeScript, JavaScript, Vite, Python, Go, MySQL, Redis, Docker, Git, Linux" />
 
-| Project | Focus | Signal |
-| --- | --- | --- |
-| [opensource4you](https://github.com/opensource4you) | Apache-Taipei · 源來適你 | Team member |
-| [DaZuiZui/ZuiOJ](https://github.com/DaZuiZui/ZuiOJ) | Online judge platform · Java / Spring Cloud / Vue | ![Stars](https://img.shields.io/github/stars/DaZuiZui/ZuiOJ?style=flat-square&label=stars) ![Forks](https://img.shields.io/github/forks/DaZuiZui/ZuiOJ?style=flat-square&label=forks) |
-| [vuejs/core](https://github.com/vuejs/core) | Vue compiler and runtime · TypeScript | ![Stars](https://img.shields.io/github/stars/vuejs/core?style=flat-square&label=stars) ![Forks](https://img.shields.io/github/forks/vuejs/core?style=flat-square&label=forks) |
-| [vitejs/vite](https://github.com/vitejs/vite) | Next-generation frontend tooling · TypeScript | ![Stars](https://img.shields.io/github/stars/vitejs/vite?style=flat-square&label=stars) ![Forks](https://img.shields.io/github/forks/vitejs/vite?style=flat-square&label=forks) |
-| [apache/iotdb](https://github.com/apache/iotdb) | Time-series database and SQL engine · Java | ![Stars](https://img.shields.io/github/stars/apache/iotdb?style=flat-square&label=stars) ![Forks](https://img.shields.io/github/forks/apache/iotdb?style=flat-square&label=forks) |
-| [Simon-He95/markstream-vue](https://github.com/Simon-He95/markstream-vue) | Streaming Markdown rendering for AI apps · Vue | ![Stars](https://img.shields.io/github/stars/Simon-He95/markstream-vue?style=flat-square&label=stars) ![Forks](https://img.shields.io/github/forks/Simon-He95/markstream-vue?style=flat-square&label=forks) |
-| [rolldown/rolldown](https://github.com/rolldown/rolldown) | Rust bundler for JavaScript and TypeScript | ![Stars](https://img.shields.io/github/stars/rolldown/rolldown?style=flat-square&label=stars) ![Forks](https://img.shields.io/github/forks/rolldown/rolldown?style=flat-square&label=forks) |
-| [apache/tsfile](https://github.com/apache/tsfile) | Time-series file format · Java | ![Stars](https://img.shields.io/github/stars/apache/tsfile?style=flat-square&label=stars) ![Forks](https://img.shields.io/github/forks/apache/tsfile?style=flat-square&label=forks) |
+- **Backend and data** · Java, Spring Boot, Spring Cloud, Python, Go, MySQL, Redis
+- **Frontend** · Vue, TypeScript, JavaScript, Vite
+- **Development tools** · Docker, Git, Linux
 
-## Tech Stack
+## Beyond code
 
-- **Primary:** Java, Spring Boot, Spring Cloud, Vue, TypeScript, JavaScript
-- **Also using:** Python, Go, MySQL, Redis, Docker, Git, Linux
+I started teaching myself to code in junior high school. I speak Chinese and English, know a little Japanese, and am learning Cantonese.
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,vue,js,ts,python,go,mysql,redis,docker,git,github,linux,idea,vscode&perline=8" alt="Java, Spring, Vue, TypeScript, JavaScript, Python, Go, MySQL, Redis, Docker, Git, GitHub, and Linux technology stack" />
-</div>
+我从初中开始自学编程，喜欢把想法做成能运行的产品。代码之外，我喜欢游戏和爬宠，梦想是去动物园当饲养员。
 
-## Beyond Code
-
-I have taught myself programming since junior high school. I enjoy turning ideas into working software, contributing to open source, improving backend systems, and polishing frontend experiences.
-
-我从初中开始自学编程，喜欢把想法做成能运行的产品，也喜欢开源、后端系统、前端体验和实用工具。代码之外，我喜欢游戏和爬宠，最终梦想是去动物园当饲养员。
-
-## Connect
-
-<div align="center">
-  <a href="mailto:bryanyang0225@gmail.com">
-    <img src="https://img.shields.io/badge/Work%20with%20me-Email%20me-38bdf8?style=for-the-badge" alt="Work with me" />
-  </a>
-</div>
-
-<br />
-
-<div align="center">
-  <sub>Code, learn, ship, repeat.</sub>
-  <br />
-  <img
-    width="100%"
-    src="./assets/profile-footer.svg"
-    alt="Footer wave"
-  />
-</div>
+![谢谢来访 · Thanks for visiting](./assets/thanks.png)
