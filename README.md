@@ -42,6 +42,21 @@
 
 <strong>DaZuiZui（Bryan Yang）</strong> 是 <strong>Apache-Taipei</strong>（源來適你）团队成员，一名来自中国、常驻香港的开源开发者。他同时是 Vue Vine 团队成员、ZuiOJ 创建者，主要关注 Java 后端、Vue / TypeScript 生态、数据库查询能力和开发者工具，并为 Vue.js Core、Apache IoTDB 和 Markstream Vue 进行维护。
 
+## Latest Merged Pull Requests
+
+<!-- public-prs:start -->
+
+| Merged | Pull request | Title |
+| --- | --- | --- |
+| 2026-12-15 | [apache/tsfile#1238](https://github.com/apache/tsfile/pull/1238) | \[Python\] Fix AttributeError in RowRecord.add\_field() |
+| 2026-12-15 | [apache/seatunnel#13855](https://github.com/apache/seatunnel/pull/13855) | fix/iotdb-time-partition-bounds |
+| 2026-12-14 | [apache/tsfile#1229](https://github.com/apache/tsfile/pull/1229) | \[C++\] Read Java empty-device series by single-node path |
+| 2026-12-14 | [apache/iotdb#19637](https://github.com/apache/iotdb/pull/19637) | fix/python-tablet-duplicate-timestamps |
+| 2026-12-14 | [apache/iotdb#19640](https://github.com/apache/iotdb/pull/19640) | \[Python Client\] Preserve earlier query rows when calling SessionDataSet.next() |
+
+<!-- Public PRs verified 2026-12 -->
+<!-- public-prs:end -->
+
 ## Profile Snapshot
 
 | Field | Details |
