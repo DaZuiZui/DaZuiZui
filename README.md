@@ -24,6 +24,13 @@ I'm **Bryan Yang (DaZuiZui)**, a Chinese open-source developer based in Hong Kon
 
 <!-- public-prs:start -->
 
+**2026-12-17**
+
+- [apache/seatunnel#14023](https://github.com/apache/seatunnel/pull/14023) · \[Fix\]\[Connector-V2\] Handle full Tablets in the IoTDBv2 table sink
+- [apache/seatunnel#14027](https://github.com/apache/seatunnel/pull/14027) · \[Fix\]\[Connector-V2\] Propagate InfluxDB source split assignment failures
+- [apache/seatunnel#14045](https://github.com/apache/seatunnel/pull/14045) · \[Fix\]\[Connector-V2\] Propagate TDengine source split assignment failures
+- [apache/seatunnel#14051](https://github.com/apache/seatunnel/pull/14051) · \[Fix\]\[Connector-V2\] Propagate Easysearch source split assignment failures
+
 **2026-12-16**
 
 - [apache/tsfile#1244](https://github.com/apache/tsfile/pull/1244) · \[Python\] Fix Field accessors for datetime.date values
@@ -37,14 +44,6 @@ I'm **Bryan Yang (DaZuiZui)**, a Chinese open-source developer based in Hong Kon
 - [apache/iotdb#19645](https://github.com/apache/iotdb/pull/19645) · \[CLI\] Respect timestamp precision in custom time formats
 - [apache/tsfile#1238](https://github.com/apache/tsfile/pull/1238) · \[Python\] Fix AttributeError in RowRecord.add\_field()
 - [apache/seatunnel#13855](https://github.com/apache/seatunnel/pull/13855) · fix/iotdb-time-partition-bounds
-
-**2026-12-14**
-
-- [apache/tsfile#1229](https://github.com/apache/tsfile/pull/1229) · \[C++\] Read Java empty-device series by single-node path
-- [apache/iotdb#19637](https://github.com/apache/iotdb/pull/19637) · fix/python-tablet-duplicate-timestamps
-- [apache/iotdb#19640](https://github.com/apache/iotdb/pull/19640) · \[Python Client\] Preserve earlier query rows when calling SessionDataSet.next()
-- [apache/tsfile#1225](https://github.com/apache/tsfile/pull/1225) · Test the literal empty-device Bloom filter key in the C++ writer
-- [apache/tsfile#1223](https://github.com/apache/tsfile/pull/1223) · Fix C++ writer metadata growth on index build retries
 
 <!-- Public PRs verified 2026-12 -->
 <!-- public-prs:end -->
