@@ -24,6 +24,11 @@ I'm **Bryan Yang (DaZuiZui)**, a Chinese open-source developer based in Hong Kon
 
 <!-- public-prs:start -->
 
+**2026-12-16**
+
+- [apache/tsfile#1244](https://github.com/apache/tsfile/pull/1244) · \[Python\] Fix Field accessors for datetime.date values
+- [apache/iotdb#19662](https://github.com/apache/iotdb/pull/19662) · \[Python Client\] Preserve unread rows in DataFrames after has\_next()
+
 **2026-12-15**
 
 - [apache/tsfile#1222](https://github.com/apache/tsfile/pull/1222) · Fix C++ close retries after partial footer writes
