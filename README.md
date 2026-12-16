@@ -26,6 +26,9 @@ I'm **Bryan Yang (DaZuiZui)**, a Chinese open-source developer based in Hong Kon
 
 **2026-12-15**
 
+- [apache/tsfile#1222](https://github.com/apache/tsfile/pull/1222) · Fix C++ close retries after partial footer writes
+- [apache/iotdb#19653](https://github.com/apache/iotdb/pull/19653) · fix/python-string-record-none
+- [apache/iotdb#19650](https://github.com/apache/iotdb/pull/19650) · \[Java Client\] Preserve caller timestamps in single-device batch inserts
 - [apache/iotdb#19645](https://github.com/apache/iotdb/pull/19645) · \[CLI\] Respect timestamp precision in custom time formats
 - [apache/tsfile#1238](https://github.com/apache/tsfile/pull/1238) · \[Python\] Fix AttributeError in RowRecord.add\_field()
 - [apache/seatunnel#13855](https://github.com/apache/seatunnel/pull/13855) · fix/iotdb-time-partition-bounds
@@ -37,10 +40,6 @@ I'm **Bryan Yang (DaZuiZui)**, a Chinese open-source developer based in Hong Kon
 - [apache/iotdb#19640](https://github.com/apache/iotdb/pull/19640) · \[Python Client\] Preserve earlier query rows when calling SessionDataSet.next()
 - [apache/tsfile#1225](https://github.com/apache/tsfile/pull/1225) · Test the literal empty-device Bloom filter key in the C++ writer
 - [apache/tsfile#1223](https://github.com/apache/tsfile/pull/1223) · Fix C++ writer metadata growth on index build retries
-
-**2026-12-13**
-
-- [apache/tsfile#1227](https://github.com/apache/tsfile/pull/1227) · \[C++\] Handle empty device IDs in tree table queries
 
 <!-- Public PRs verified 2026-12 -->
 <!-- public-prs:end -->
