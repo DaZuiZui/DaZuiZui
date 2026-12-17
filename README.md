@@ -12,7 +12,7 @@ I'm **Bryan Yang** ([@DaZuiZui](https://github.com/DaZuiZui)), an [Apache SeaTun
 
 | Project | Role | What I work on |
 | --- | --- | --- |
-| [Apache SeaTunnel](https://github.com/apache/seatunnel) | **Committer** | Fix [IoTDB time partitioning](https://github.com/apache/seatunnel/pull/13855) so parallel reads cover each timestamp exactly once. Report split assignment failures in [InfluxDB](https://github.com/apache/seatunnel/pull/14027), [TDengine](https://github.com/apache/seatunnel/pull/14045), and [Easysearch](https://github.com/apache/seatunnel/pull/14051) so jobs can't silently skip data. |
+| [Apache SeaTunnel](https://github.com/apache/seatunnel) | **Committer** | Develop and maintain data connectors (Connector V2) and improve task execution, checkpointing, and recovery in the Zeta engine. |
 | [Apache IoTDB](https://github.com/apache/iotdb) | Contributor | Extend the SQL engine with time-series functions and column aliases. Improve window queries and how JDBC and Python clients read results. |
 | [Apache TsFile](https://github.com/apache/tsfile) | Contributor | Reduce memory use during index rebuilds in the C++ writer and improve row handling in the Python API. |
 | [Vue.js Core](https://github.com/vuejs/core) | Contributor | Improve slot compilation and how the Vue runtime caches components with `KeepAlive` and `Suspense`. |
