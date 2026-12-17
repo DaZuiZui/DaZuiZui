@@ -26,6 +26,8 @@ I'm **Bryan Yang** ([@DaZuiZui](https://github.com/DaZuiZui)), an [Apache SeaTun
 
 **2026-12-17**
 
+- [apache/iotdb#19692](https://github.com/apache/iotdb/pull/19692) · Fix null results for sliding window SUM and AVG
+- [apache/iotdb#19667](https://github.com/apache/iotdb/pull/19667) · Fix inconsistent time zones across Java SessionPool connections
 - [apache/seatunnel#14023](https://github.com/apache/seatunnel/pull/14023) · \[Fix\]\[Connector-V2\] Handle full Tablets in the IoTDBv2 table sink
 - [apache/seatunnel#14027](https://github.com/apache/seatunnel/pull/14027) · \[Fix\]\[Connector-V2\] Propagate InfluxDB source split assignment failures
 - [apache/seatunnel#14045](https://github.com/apache/seatunnel/pull/14045) · \[Fix\]\[Connector-V2\] Propagate TDengine source split assignment failures
@@ -35,15 +37,6 @@ I'm **Bryan Yang** ([@DaZuiZui](https://github.com/DaZuiZui)), an [Apache SeaTun
 
 - [apache/tsfile#1244](https://github.com/apache/tsfile/pull/1244) · \[Python\] Fix Field accessors for datetime.date values
 - [apache/iotdb#19662](https://github.com/apache/iotdb/pull/19662) · \[Python Client\] Preserve unread rows in DataFrames after has\_next()
-
-**2026-12-15**
-
-- [apache/tsfile#1222](https://github.com/apache/tsfile/pull/1222) · Fix C++ close retries after partial footer writes
-- [apache/iotdb#19653](https://github.com/apache/iotdb/pull/19653) · fix/python-string-record-none
-- [apache/iotdb#19650](https://github.com/apache/iotdb/pull/19650) · \[Java Client\] Preserve caller timestamps in single-device batch inserts
-- [apache/iotdb#19645](https://github.com/apache/iotdb/pull/19645) · \[CLI\] Respect timestamp precision in custom time formats
-- [apache/tsfile#1238](https://github.com/apache/tsfile/pull/1238) · \[Python\] Fix AttributeError in RowRecord.add\_field()
-- [apache/seatunnel#13855](https://github.com/apache/seatunnel/pull/13855) · fix/iotdb-time-partition-bounds
 
 <!-- Public PRs verified 2026-12 -->
 <!-- public-prs:end -->
