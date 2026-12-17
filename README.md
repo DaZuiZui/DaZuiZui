@@ -1,24 +1,24 @@
+# DaZuiZui (Bryan Yang) · Apache SeaTunnel Committer
+
 ![Hong Kong’s Victoria Harbour at sunset, with a red-sailed junk and the city skyline](./assets/victoria-harbour.png)
 
-# DaZuiZui (Bryan Yang)
+I'm **Bryan Yang** ([@DaZuiZui](https://github.com/DaZuiZui)), an [Apache SeaTunnel Committer](https://seatunnel.apache.org/) and a Chinese open-source developer based in Hong Kong. I'm a member of the [Apache-Taipei](https://github.com/opensource4you) and [Vue Vine](https://github.com/vue-vine) teams. I also help maintain Apache IoTDB, Apache TsFile, Vue.js Core, Vite, and Markstream Vue.
 
-I'm **Bryan Yang (DaZuiZui)**, a Chinese open-source developer based in Hong Kong and a member of the [Apache-Taipei](https://github.com/opensource4you) and [Vue Vine](https://github.com/vue-vine) teams. I help maintain Apache IoTDB, Apache SeaTunnel, Apache TsFile, Vue.js Core, Vite, and Markstream Vue.
+我是 **DaZuiZui（Bryan Yang）**，常驻香港的中国开源开发者，现为 **Apache SeaTunnel 提交者（Committer）**。我是 Apache-Taipei（源來適你）和 Vue Vine 团队成员，也参与 Apache IoTDB、Apache TsFile、Vue.js Core、Vite 和 Markstream Vue 的维护。
 
-我是 **DaZuiZui（Bryan Yang）**，常驻香港的中国开源开发者，也是 Apache-Taipei（源來適你）和 Vue Vine 团队成员。我参与 Apache IoTDB、Apache SeaTunnel、Apache TsFile、Vue.js Core、Vite 和 Markstream Vue 的维护。
-
-[bryanyang0225@gmail.com](mailto:bryanyang0225@gmail.com) · [GitHub](https://github.com/DaZuiZui) · [X @Dazui0225](https://x.com/Dazui0225)
+[bryanyang0225@gmail.com](mailto:bryanyang0225@gmail.com) · [GitHub @DaZuiZui](https://github.com/DaZuiZui) · [X @Dazui0225](https://x.com/Dazui0225)
 
 ## Open-source projects
 
-| Project | What I work on |
-| --- | --- |
-| [Apache IoTDB](https://github.com/apache/iotdb) | Extend the SQL engine with time-series functions and column aliases. Improve window queries and how JDBC and Python clients read results. |
-| [Apache SeaTunnel](https://github.com/apache/seatunnel) | Fix time partitioning in the IoTDB connectors so parallel reads cover each timestamp exactly once. |
-| [Apache TsFile](https://github.com/apache/tsfile) | Reduce memory use during index rebuilds in the C++ writer and improve row handling in the Python API. |
-| [Vue.js Core](https://github.com/vuejs/core) | Improve slot compilation and how the Vue runtime caches components with `KeepAlive` and `Suspense`. |
-| [Vite](https://github.com/vitejs/vite) | Refine dependency cycle detection in the module runner during concurrent server-side rendering. |
-| [Rolldown](https://github.com/rolldown/rolldown) | Work on built-in plugin metadata so build tools can explain what each plugin adds to a bundle. |
-| [Markstream Vue](https://github.com/Simon-He95/markstream-vue) | Improve streaming Markdown parsing and scroll stability as AI responses render. |
+| Project | Role | What I work on |
+| --- | --- | --- |
+| [Apache SeaTunnel](https://github.com/apache/seatunnel) | **Committer** | Fix [IoTDB time partitioning](https://github.com/apache/seatunnel/pull/13855) so parallel reads cover each timestamp exactly once. Report split assignment failures in [InfluxDB](https://github.com/apache/seatunnel/pull/14027), [TDengine](https://github.com/apache/seatunnel/pull/14045), and [Easysearch](https://github.com/apache/seatunnel/pull/14051) so jobs can't silently skip data. |
+| [Apache IoTDB](https://github.com/apache/iotdb) | Contributor | Extend the SQL engine with time-series functions and column aliases. Improve window queries and how JDBC and Python clients read results. |
+| [Apache TsFile](https://github.com/apache/tsfile) | Contributor | Reduce memory use during index rebuilds in the C++ writer and improve row handling in the Python API. |
+| [Vue.js Core](https://github.com/vuejs/core) | Contributor | Improve slot compilation and how the Vue runtime caches components with `KeepAlive` and `Suspense`. |
+| [Vite](https://github.com/vitejs/vite) | Contributor | Refine dependency cycle detection in the module runner during concurrent server-side rendering. |
+| [Rolldown](https://github.com/rolldown/rolldown) | Contributor | Work on built-in plugin metadata so build tools can explain what each plugin adds to a bundle. |
+| [Markstream Vue](https://github.com/Simon-He95/markstream-vue) | Contributor | Improve streaming Markdown parsing and scroll stability as AI responses render. |
 
 ## Merged pull requests · Last 3 days
 
