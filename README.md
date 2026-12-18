@@ -4,7 +4,7 @@
 
 I'm **Bryan Yang** ([@DaZuiZui](https://github.com/DaZuiZui)), an [Apache SeaTunnel Committer](https://seatunnel.apache.org/) and a Chinese open-source developer based in Hong Kong. I'm a member of the [Apache-Taipei](https://github.com/opensource4you) and [Vue Vine](https://github.com/vue-vine) teams. I also help maintain Apache IoTDB, Apache TsFile, Vue.js Core, Vite, and Markstream Vue.
 
-我是 **DaZuiZui（Bryan Yang）**，常驻香港的中国开源开发者，现为 **Apache SeaTunnel 提交者（Committer）**。我是 Apache-Taipei（源來適你）和 Vue Vine 团队成员，也参与 Apache IoTDB、Apache TsFile、Vue.js Core、Vite 和 Markstream Vue 的维护。
+我是 **DaZuiZui（Bryan Yang）**，常驻香港的中国开源开发者，现为 **Apache SeaTunnel Committer**。我是 Apache-Taipei（源來適你）和 Vue Vine 团队成员，也参与 Apache IoTDB、Apache TsFile、Vue.js Core、Vite 和 Markstream Vue 的维护。
 
 [bryanyang0225@gmail.com](mailto:bryanyang0225@gmail.com) · [GitHub @DaZuiZui](https://github.com/DaZuiZui) · [X @Dazui0225](https://x.com/Dazui0225)
 
