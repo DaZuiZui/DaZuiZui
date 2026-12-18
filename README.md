@@ -39,11 +39,6 @@ I'm **Bryan Yang** ([@DaZuiZui](https://github.com/DaZuiZui)), an [Apache SeaTun
 - [apache/seatunnel#14045](https://github.com/apache/seatunnel/pull/14045) · \[Fix\]\[Connector-V2\] Propagate TDengine source split assignment failures
 - [apache/seatunnel#14051](https://github.com/apache/seatunnel/pull/14051) · \[Fix\]\[Connector-V2\] Propagate Easysearch source split assignment failures
 
-**2026-12-16**
-
-- [apache/tsfile#1244](https://github.com/apache/tsfile/pull/1244) · \[Python\] Fix Field accessors for datetime.date values
-- [apache/iotdb#19662](https://github.com/apache/iotdb/pull/19662) · \[Python Client\] Preserve unread rows in DataFrames after has\_next()
-
 <!-- Public PRs verified 2026-12 -->
 <!-- public-prs:end -->
 
