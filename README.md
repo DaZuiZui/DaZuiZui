@@ -24,6 +24,10 @@ I'm **Bryan Yang** ([@DaZuiZui](https://github.com/DaZuiZui)), an [Apache SeaTun
 
 <!-- public-prs:start -->
 
+**2026-12-18**
+
+- [apache/tsfile#1224](https://github.com/apache/tsfile/pull/1224) · Handle allocation failure during C++ Bloom hook lookup
+
 **2026-12-17**
 
 - [apache/iotdb#19692](https://github.com/apache/iotdb/pull/19692) · Fix null results for sliding window SUM and AVG
