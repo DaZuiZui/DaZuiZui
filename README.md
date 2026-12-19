@@ -30,15 +30,6 @@ I'm **Bryan Yang** ([@DaZuiZui](https://github.com/DaZuiZui)), an [Apache SeaTun
 - [DaZuiZui/ZuiBlog2#10](https://github.com/DaZuiZui/ZuiBlog2/pull/10) · 2026 年度成绩新增「受邀加入 Apache SeaTunnel」
 - [apache/tsfile#1224](https://github.com/apache/tsfile/pull/1224) · Handle allocation failure during C++ Bloom hook lookup
 
-**2026-12-17**
-
-- [apache/iotdb#19692](https://github.com/apache/iotdb/pull/19692) · Fix null results for sliding window SUM and AVG
-- [apache/iotdb#19667](https://github.com/apache/iotdb/pull/19667) · Fix inconsistent time zones across Java SessionPool connections
-- [apache/seatunnel#14023](https://github.com/apache/seatunnel/pull/14023) · \[Fix\]\[Connector-V2\] Handle full Tablets in the IoTDBv2 table sink
-- [apache/seatunnel#14027](https://github.com/apache/seatunnel/pull/14027) · \[Fix\]\[Connector-V2\] Propagate InfluxDB source split assignment failures
-- [apache/seatunnel#14045](https://github.com/apache/seatunnel/pull/14045) · \[Fix\]\[Connector-V2\] Propagate TDengine source split assignment failures
-- [apache/seatunnel#14051](https://github.com/apache/seatunnel/pull/14051) · \[Fix\]\[Connector-V2\] Propagate Easysearch source split assignment failures
-
 <!-- Public PRs verified 2026-12 -->
 <!-- public-prs:end -->
 
