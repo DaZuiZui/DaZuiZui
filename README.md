@@ -24,11 +24,7 @@ I'm **Bryan Yang** ([@DaZuiZui](https://github.com/DaZuiZui)), an [Apache SeaTun
 
 <!-- public-prs:start -->
 
-**2026-12-18**
-
-- [DaZuiZui/ZuiBlog2#11](https://github.com/DaZuiZui/ZuiBlog2/pull/11) · 调整十月手记，将年度最佳游戏换成《魔兽世界：无限》
-- [DaZuiZui/ZuiBlog2#10](https://github.com/DaZuiZui/ZuiBlog2/pull/10) · 2026 年度成绩新增「受邀加入 Apache SeaTunnel」
-- [apache/tsfile#1224](https://github.com/apache/tsfile/pull/1224) · Handle allocation failure during C++ Bloom hook lookup
+No public pull requests merged in the last three days.
 
 <!-- Public PRs verified 2026-12 -->
 <!-- public-prs:end -->
