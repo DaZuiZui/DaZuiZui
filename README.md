@@ -26,6 +26,7 @@ I'm **Bryan Yang** ([@DaZuiZui](https://github.com/DaZuiZui)), an [Apache SeaTun
 
 **2026-12-21**
 
+- [DaZuiZui/ZuiBlog2#12](https://github.com/DaZuiZui/ZuiBlog2/pull/12) · 2026 年度总结换用山林封面，新增年度单曲与感悟，修复成绩页翻页迟滞
 - [apache/seatunnel#14030](https://github.com/apache/seatunnel/pull/14030) · \[Fix\]\[Connector-V2\] Propagate Kudu source split assignment failures
 - [apache/seatunnel#14017](https://github.com/apache/seatunnel/pull/14017) · \[Fix\]\[Connector-V2\] Propagate IoTDB source split assignment failures
 
