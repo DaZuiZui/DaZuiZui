@@ -24,7 +24,10 @@ I'm **Bryan Yang** ([@DaZuiZui](https://github.com/DaZuiZui)), an [Apache SeaTun
 
 <!-- public-prs:start -->
 
-No public pull requests merged in the last three days.
+**2026-12-21**
+
+- [apache/seatunnel#14030](https://github.com/apache/seatunnel/pull/14030) · \[Fix\]\[Connector-V2\] Propagate Kudu source split assignment failures
+- [apache/seatunnel#14017](https://github.com/apache/seatunnel/pull/14017) · \[Fix\]\[Connector-V2\] Propagate IoTDB source split assignment failures
 
 <!-- Public PRs verified 2026-12 -->
 <!-- public-prs:end -->
