@@ -30,6 +30,10 @@ I'm **Bryan Yang** ([@DaZuiZui](https://github.com/DaZuiZui)), an [Apache SeaTun
 
 <!-- public-prs:start -->
 
+**2026-12-23**
+
+- [apache/tsfile#1278](https://github.com/apache/tsfile/pull/1278) · fix(cpp): preserve schema TAG order when writing reordered tablets
+
 **2026-12-21**
 
 - [DaZuiZui/ZuiBlog2#12](https://github.com/DaZuiZui/ZuiBlog2/pull/12) · 2026 年度总结换用山林封面，新增年度单曲与感悟，修复成绩页翻页迟滞
