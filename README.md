@@ -10,9 +10,9 @@ I'm **Bryan Yang** ([@DaZuiZui](https://github.com/DaZuiZui)), an [Apache SeaTun
 
 ## 2026 year in review
 
-[2026，向光而行](https://dazui.dev/demo/year/2026/) · twelve months, nine cities from Shenzhen to Kuala Lumpur, the games and songs that stayed, and the year I joined Apache.
+[2026, Walking Toward the Light](https://dazui.dev/demo/year/2026/) · twelve months, nine cities from Shenzhen to Kuala Lumpur, the games and songs that stayed, and the year I joined Apache.
 
-[打开 2026 年度总结 →](https://dazui.dev/demo/year/2026/)
+[Read the 2026 year in review →](https://dazui.dev/demo/year/2026/)
 
 ## Open-source projects
 
