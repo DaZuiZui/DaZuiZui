@@ -24,8 +24,15 @@ I'm **Bryan Yang** ([@DaZuiZui](https://github.com/DaZuiZui)), an [Apache SeaTun
 
 <!-- public-prs:start -->
 
+**2026-12-24**
+
+- [apache/opendal#9925](https://github.com/apache/opendal/pull/9925) · feat(bindings/c,go): expose WriteOptions.content\_language
+- [apache/opendal#9924](https://github.com/apache/opendal/pull/9924) · feat(bindings/c,go): expose ListOptions.glob
+
 **2026-12-23**
 
+- [apache/seatunnel#14101](https://github.com/apache/seatunnel/pull/14101) · \[Fix\]\[Connector-V2\]\[MongoDB\] Reject incomplete primary keys before updates and deletes
+- [apache/seatunnel#14165](https://github.com/apache/seatunnel/pull/14165) · \[Fix\]\[Connector-V2\] Preserve signed TINYINT values in the MongoDB sink
 - [spring-projects/spring-integration#12046](https://github.com/spring-projects/spring-integration/pull/12046) · Fix incomplete SpEL expressions in transformer examples
 - [spring-projects/spring-amqp#3987](https://github.com/spring-projects/spring-amqp/pull/3987) · Correct the JUnit extension and AMQP protocol names in the contributor guide
 - [apache/seatunnel#14028](https://github.com/apache/seatunnel/pull/14028) · \[Fix\]\[Connector-V2\] Propagate Azure Cosmos DB source split assignment failures
@@ -37,16 +44,6 @@ I'm **Bryan Yang** ([@DaZuiZui](https://github.com/DaZuiZui)), an [Apache SeaTun
 - [apache/iotdb#19745](https://github.com/apache/iotdb/pull/19745) · \[Python Client\] Honor the SQL TZ() clause when rendering TIMESTAMP results
 - [apache/iotdb#19735](https://github.com/apache/iotdb/pull/19735) · Enforce JDBC Statement.setMaxRows across result blocks and pages
 - [apache/tsfile#1278](https://github.com/apache/tsfile/pull/1278) · fix(cpp): preserve schema TAG order when writing reordered tablets
-
-**2026-12-21**
-
-- [DaZuiZui/ZuiBlog2#12](https://github.com/DaZuiZui/ZuiBlog2/pull/12) · 2026 年度总结换用山林封面，新增年度单曲与感悟，修复成绩页翻页迟滞
-- [apache/seatunnel#14030](https://github.com/apache/seatunnel/pull/14030) · \[Fix\]\[Connector-V2\] Propagate Kudu source split assignment failures
-- [apache/seatunnel#14017](https://github.com/apache/seatunnel/pull/14017) · \[Fix\]\[Connector-V2\] Propagate IoTDB source split assignment failures
-
-**2026-12-18**
-
-- [DaZuiZui/ZuiBlog2#11](https://github.com/DaZuiZui/ZuiBlog2/pull/11) · 调整十月手记，将年度最佳游戏换成《魔兽世界：无限》
 
 <!-- Public PRs verified 2026-12 -->
 <!-- public-prs:end -->
