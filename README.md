@@ -32,6 +32,7 @@ I'm **Bryan Yang** ([@DaZuiZui](https://github.com/DaZuiZui)), an [Apache SeaTun
 
 **2026-12-23**
 
+- [apache/iotdb#19747](https://github.com/apache/iotdb/pull/19747) · fix/python-dataframe-trailing-nuls
 - [apache/iotdb#19745](https://github.com/apache/iotdb/pull/19745) · \[Python Client\] Honor the SQL TZ() clause when rendering TIMESTAMP results
 - [apache/iotdb#19735](https://github.com/apache/iotdb/pull/19735) · Enforce JDBC Statement.setMaxRows across result blocks and pages
 - [apache/tsfile#1278](https://github.com/apache/tsfile/pull/1278) · fix(cpp): preserve schema TAG order when writing reordered tablets
@@ -55,7 +56,6 @@ I'm **Bryan Yang** ([@DaZuiZui](https://github.com/DaZuiZui)), an [Apache SeaTun
 - [apache/seatunnel#14023](https://github.com/apache/seatunnel/pull/14023) · \[Fix\]\[Connector-V2\] Handle full Tablets in the IoTDBv2 table sink
 - [apache/seatunnel#14027](https://github.com/apache/seatunnel/pull/14027) · \[Fix\]\[Connector-V2\] Propagate InfluxDB source split assignment failures
 - [apache/seatunnel#14045](https://github.com/apache/seatunnel/pull/14045) · \[Fix\]\[Connector-V2\] Propagate TDengine source split assignment failures
-- [apache/seatunnel#14051](https://github.com/apache/seatunnel/pull/14051) · \[Fix\]\[Connector-V2\] Propagate Easysearch source split assignment failures
 
 <!-- Public PRs verified 2026-12 -->
 <!-- public-prs:end -->
