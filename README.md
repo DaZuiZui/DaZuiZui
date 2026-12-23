@@ -8,12 +8,6 @@ I'm **Bryan Yang** ([@DaZuiZui](https://github.com/DaZuiZui)), an [Apache SeaTun
 
 [bryanyang0225@gmail.com](mailto:bryanyang0225@gmail.com) · [GitHub @DaZuiZui](https://github.com/DaZuiZui) · [X @Dazui0225](https://x.com/Dazui0225)
 
-## 2026 year in review
-
-[2026, Walking Toward the Light](https://dazui.dev/demo/year/2026/) · 
-
-[Read the 2026 year in review →](https://dazui.dev/demo/year/2026/)
-
 ## Open-source projects
 
 | Project | Role | What I work on |
@@ -77,3 +71,5 @@ I started teaching myself to code in junior high school. I speak Chinese and Eng
 我从初中开始自学编程，喜欢把想法做成能运行的产品。代码之外，我喜欢游戏和爬宠，梦想是去动物园当饲养员。
 
 ![谢谢来访 · Thanks for visiting](./assets/thanks.png)
+
+Thanks for taking the time to get to know me! If you like me so far, I’d love for you to read [my 2026 year in review](https://dazui.dev/demo/year/2026/).
