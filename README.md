@@ -26,6 +26,13 @@ I'm **Bryan Yang** ([@DaZuiZui](https://github.com/DaZuiZui)), an [Apache SeaTun
 
 **2026-12-23**
 
+- [spring-projects/spring-integration#12046](https://github.com/spring-projects/spring-integration/pull/12046) · Fix incomplete SpEL expressions in transformer examples
+- [spring-projects/spring-amqp#3987](https://github.com/spring-projects/spring-amqp/pull/3987) · Correct the JUnit extension and AMQP protocol names in the contributor guide
+- [apache/seatunnel#14028](https://github.com/apache/seatunnel/pull/14028) · \[Fix\]\[Connector-V2\] Propagate Azure Cosmos DB source split assignment failures
+- [apache/seatunnel#14034](https://github.com/apache/seatunnel/pull/14034) · \[Fix\]\[Connector-V2\] Propagate Paimon source split assignment failures
+- [apache/iotdb#19751](https://github.com/apache/iotdb/pull/19751) · fix/lag-lead-ignore-nulls-zero-offset
+- [apache/asyncband#547](https://github.com/apache/asyncband/pull/547) · test(singleflight): cover waiters across Group::forget
+- [apache/asyncband#548](https://github.com/apache/asyncband/pull/548) · docs(broadcast): expose the slow receiver backpressure example
 - [apache/iotdb#19747](https://github.com/apache/iotdb/pull/19747) · fix/python-dataframe-trailing-nuls
 - [apache/iotdb#19745](https://github.com/apache/iotdb/pull/19745) · \[Python Client\] Honor the SQL TZ() clause when rendering TIMESTAMP results
 - [apache/iotdb#19735](https://github.com/apache/iotdb/pull/19735) · Enforce JDBC Statement.setMaxRows across result blocks and pages
@@ -40,16 +47,6 @@ I'm **Bryan Yang** ([@DaZuiZui](https://github.com/DaZuiZui)), an [Apache SeaTun
 **2026-12-18**
 
 - [DaZuiZui/ZuiBlog2#11](https://github.com/DaZuiZui/ZuiBlog2/pull/11) · 调整十月手记，将年度最佳游戏换成《魔兽世界：无限》
-- [DaZuiZui/ZuiBlog2#10](https://github.com/DaZuiZui/ZuiBlog2/pull/10) · 2026 年度成绩新增「受邀加入 Apache SeaTunnel」
-- [apache/tsfile#1224](https://github.com/apache/tsfile/pull/1224) · Handle allocation failure during C++ Bloom hook lookup
-
-**2026-12-17**
-
-- [apache/iotdb#19692](https://github.com/apache/iotdb/pull/19692) · Fix null results for sliding window SUM and AVG
-- [apache/iotdb#19667](https://github.com/apache/iotdb/pull/19667) · Fix inconsistent time zones across Java SessionPool connections
-- [apache/seatunnel#14023](https://github.com/apache/seatunnel/pull/14023) · \[Fix\]\[Connector-V2\] Handle full Tablets in the IoTDBv2 table sink
-- [apache/seatunnel#14027](https://github.com/apache/seatunnel/pull/14027) · \[Fix\]\[Connector-V2\] Propagate InfluxDB source split assignment failures
-- [apache/seatunnel#14045](https://github.com/apache/seatunnel/pull/14045) · \[Fix\]\[Connector-V2\] Propagate TDengine source split assignment failures
 
 <!-- Public PRs verified 2026-12 -->
 <!-- public-prs:end -->
