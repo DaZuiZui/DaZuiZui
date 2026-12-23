@@ -26,12 +26,13 @@ I'm **Bryan Yang** ([@DaZuiZui](https://github.com/DaZuiZui)), an [Apache SeaTun
 | [Rolldown](https://github.com/rolldown/rolldown) | Contributor | Work on built-in plugin metadata so build tools can explain what each plugin adds to a bundle. |
 | [Markstream Vue](https://github.com/Simon-He95/markstream-vue) | Contributor | Improve streaming Markdown parsing and scroll stability as AI responses render. |
 
-## Merged pull requests · Last 3 days
+## Latest 15 merged pull requests
 
 <!-- public-prs:start -->
 
 **2026-12-23**
 
+- [apache/iotdb#19745](https://github.com/apache/iotdb/pull/19745) · \[Python Client\] Honor the SQL TZ() clause when rendering TIMESTAMP results
 - [apache/iotdb#19735](https://github.com/apache/iotdb/pull/19735) · Enforce JDBC Statement.setMaxRows across result blocks and pages
 - [apache/tsfile#1278](https://github.com/apache/tsfile/pull/1278) · fix(cpp): preserve schema TAG order when writing reordered tablets
 
@@ -40,6 +41,21 @@ I'm **Bryan Yang** ([@DaZuiZui](https://github.com/DaZuiZui)), an [Apache SeaTun
 - [DaZuiZui/ZuiBlog2#12](https://github.com/DaZuiZui/ZuiBlog2/pull/12) · 2026 年度总结换用山林封面，新增年度单曲与感悟，修复成绩页翻页迟滞
 - [apache/seatunnel#14030](https://github.com/apache/seatunnel/pull/14030) · \[Fix\]\[Connector-V2\] Propagate Kudu source split assignment failures
 - [apache/seatunnel#14017](https://github.com/apache/seatunnel/pull/14017) · \[Fix\]\[Connector-V2\] Propagate IoTDB source split assignment failures
+
+**2026-12-18**
+
+- [DaZuiZui/ZuiBlog2#11](https://github.com/DaZuiZui/ZuiBlog2/pull/11) · 调整十月手记，将年度最佳游戏换成《魔兽世界：无限》
+- [DaZuiZui/ZuiBlog2#10](https://github.com/DaZuiZui/ZuiBlog2/pull/10) · 2026 年度成绩新增「受邀加入 Apache SeaTunnel」
+- [apache/tsfile#1224](https://github.com/apache/tsfile/pull/1224) · Handle allocation failure during C++ Bloom hook lookup
+
+**2026-12-17**
+
+- [apache/iotdb#19692](https://github.com/apache/iotdb/pull/19692) · Fix null results for sliding window SUM and AVG
+- [apache/iotdb#19667](https://github.com/apache/iotdb/pull/19667) · Fix inconsistent time zones across Java SessionPool connections
+- [apache/seatunnel#14023](https://github.com/apache/seatunnel/pull/14023) · \[Fix\]\[Connector-V2\] Handle full Tablets in the IoTDBv2 table sink
+- [apache/seatunnel#14027](https://github.com/apache/seatunnel/pull/14027) · \[Fix\]\[Connector-V2\] Propagate InfluxDB source split assignment failures
+- [apache/seatunnel#14045](https://github.com/apache/seatunnel/pull/14045) · \[Fix\]\[Connector-V2\] Propagate TDengine source split assignment failures
+- [apache/seatunnel#14051](https://github.com/apache/seatunnel/pull/14051) · \[Fix\]\[Connector-V2\] Propagate Easysearch source split assignment failures
 
 <!-- Public PRs verified 2026-12 -->
 <!-- public-prs:end -->

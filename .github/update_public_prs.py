@@ -2,54 +2,57 @@ import html
 import json
 import re
 import subprocess
-from datetime import datetime, timedelta, timezone
+from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
 
 TIME_ZONE = ZoneInfo("Asia/Hong_Kong")
+LIMIT = 15
 START = "<!-- public-prs:start -->"
 END = "<!-- public-prs:end -->"
 QUERY = """
-query($search: String!, $after: String) {
-  search(query: $search, type: ISSUE, first: 100, after: $after) {
-    nodes {
-      ... on PullRequest {
-        title number url mergedAt
+query($after: String) {
+  user(login: "DaZuiZui") {
+    pullRequests(first: 50, after: $after, states: [MERGED],
+                 orderBy: {field: UPDATED_AT, direction: DESC}) {
+      nodes {
+        title number url mergedAt updatedAt
         repository { nameWithOwner visibility }
       }
+      pageInfo { hasNextPage endCursor }
     }
-    pageInfo { hasNextPage endCursor }
   }
 }
 """
 
 
-def latest_prs(now):
-    start = (now - timedelta(days=2)).replace(hour=0, minute=0, second=0, microsecond=0)
-    since = start.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    search = f"author:DaZuiZui is:pr is:merged is:public merged:>={since}"
+def latest_prs():
     results = {}
     cursor = None
     while True:
-        command = ["gh", "api", "graphql", "-f", f"query={QUERY}", "-f", f"search={search}"]
+        command = ["gh", "api", "graphql", "-f", f"query={QUERY}"]
         if cursor:
             command.extend(["-f", f"after={cursor}"])
-        page = json.loads(subprocess.check_output(command))["data"]["search"]
+        page = json.loads(subprocess.check_output(command))["data"]["user"]["pullRequests"]
         for pr in page["nodes"]:
-            if pr["repository"]["visibility"] == "PUBLIC" and pr["mergedAt"] >= since:
+            if pr["repository"]["visibility"] == "PUBLIC":
                 results[pr["url"]] = pr
 
+        latest = sorted(
+            results.values(), key=lambda pr: (pr["mergedAt"], pr["url"]), reverse=True
+        )[:LIMIT]
         if not page["pageInfo"]["hasNextPage"]:
-            break
+            return latest
+        # Each PR's updatedAt bounds its mergedAt, so older pages can now be skipped.
+        if len(latest) == LIMIT and page["nodes"][-1]["updatedAt"] < latest[-1]["mergedAt"]:
+            return latest
         cursor = page["pageInfo"]["endCursor"]
-
-    return sorted(results.values(), key=lambda pr: (pr["mergedAt"], pr["url"]), reverse=True)
 
 
 def render(prs):
     if not prs:
-        return "No public pull requests merged in the last three days."
+        return "No merged public pull requests yet."
 
     by_date = {}
     for pr in prs:
@@ -72,7 +75,7 @@ def main():
     before, section = text.split(START)
     _, after = section.split(END)
     now = datetime.now(TIME_ZONE)
-    prs = latest_prs(now)
+    prs = latest_prs()
 
     # Monthly verification keeps the schedule active during long gaps between merges.
     month = now.strftime("%Y-%m")
