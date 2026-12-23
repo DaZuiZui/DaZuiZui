@@ -74,4 +74,9 @@ I started teaching myself to code in junior high school. I speak Chinese and Eng
 
 Thanks for taking the time to get to know me! If you like me so far, I’d love for you to read [my 2026 year in review](https://dazui.dev/demo/year/2026/).
 
+<h3 align="center">
+  Like what I do or want to support me?<br>
+  ❤️ <a href="https://github.com/DaZuiZui">Follow me on GitHub!</a>
+</h3>
+
 ![谢谢来访 · Thanks for visiting](./assets/thanks.png)
