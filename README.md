@@ -25,15 +25,6 @@ I work on distributed data pipelines, time-series query engines, and storage API
 | [Apache Luovell](https://github.com/apache/luovell) | Contributor | **Streaming spreadsheet I/O and document templates** · Develop worksheet-specific schemas, dynamic Excel exports, and template rendering for Excel and Word. |
 | [Apache Asyncband](https://github.com/apache/asyncband) | Contributor | **Async Rust concurrency** · Test request coalescing and waiter isolation in `singleflight` and document backpressure in bounded broadcast channels. |
 
-### Spring
-
-| Project | Role | Modules and responsibilities |
-| --- | --- | --- |
-| [Spring Data Commons](https://github.com/spring-projects/spring-data-commons) | Contributor | **Query sorting** · Keep equality and hashing consistent across property-based and type-safe sort specifications. |
-| [Spring AMQP](https://github.com/spring-projects/spring-amqp) | Contributor | **Message construction** · Preserve message metadata and default values across builder and property-copy operations. |
-| [Spring Integration](https://github.com/spring-projects/spring-integration) | Contributor | **Message handlers and transformers** · Improve locale-independent logging configuration and validate SpEL transformations in Java DSL and XML flows. |
-| [Spring for Apache Kafka](https://github.com/spring-projects/spring-kafka) | Contributor | **Kafka testing infrastructure** · Improve consumer record assertions for keyless messages and tombstones, and maintain embedded broker examples. |
-
 ### Frontend frameworks and build tools
 
 | Project | Role | Modules and responsibilities |
