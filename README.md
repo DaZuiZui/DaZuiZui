@@ -40,24 +40,21 @@ I work on distributed data pipelines, time-series query engines, and storage API
 
 **2026-12-24**
 
-- [apache/opendal#9925](https://github.com/apache/opendal/pull/9925) · feat(bindings/c,go): expose WriteOptions.content\_language
-- [apache/opendal#9924](https://github.com/apache/opendal/pull/9924) · feat(bindings/c,go): expose ListOptions.glob
-
-**2026-12-23**
-
-- [apache/seatunnel#14101](https://github.com/apache/seatunnel/pull/14101) · \[Fix\]\[Connector-V2\]\[MongoDB\] Reject incomplete primary keys before updates and deletes
-- [apache/seatunnel#14165](https://github.com/apache/seatunnel/pull/14165) · \[Fix\]\[Connector-V2\] Preserve signed TINYINT values in the MongoDB sink
-- [spring-projects/spring-integration#12046](https://github.com/spring-projects/spring-integration/pull/12046) · Fix incomplete SpEL expressions in transformer examples
-- [spring-projects/spring-amqp#3987](https://github.com/spring-projects/spring-amqp/pull/3987) · Correct the JUnit extension and AMQP protocol names in the contributor guide
-- [apache/seatunnel#14028](https://github.com/apache/seatunnel/pull/14028) · \[Fix\]\[Connector-V2\] Propagate Azure Cosmos DB source split assignment failures
-- [apache/seatunnel#14034](https://github.com/apache/seatunnel/pull/14034) · \[Fix\]\[Connector-V2\] Propagate Paimon source split assignment failures
-- [apache/iotdb#19751](https://github.com/apache/iotdb/pull/19751) · fix/lag-lead-ignore-nulls-zero-offset
-- [apache/asyncband#547](https://github.com/apache/asyncband/pull/547) · test(singleflight): cover waiters across Group::forget
-- [apache/asyncband#548](https://github.com/apache/asyncband/pull/548) · docs(broadcast): expose the slow receiver backpressure example
-- [apache/iotdb#19747](https://github.com/apache/iotdb/pull/19747) · fix/python-dataframe-trailing-nuls
-- [apache/iotdb#19745](https://github.com/apache/iotdb/pull/19745) · \[Python Client\] Honor the SQL TZ() clause when rendering TIMESTAMP results
-- [apache/iotdb#19735](https://github.com/apache/iotdb/pull/19735) · Enforce JDBC Statement.setMaxRows across result blocks and pages
-- [apache/tsfile#1278](https://github.com/apache/tsfile/pull/1278) · fix(cpp): preserve schema TAG order when writing reordered tablets
+- [apache/opendal#10007](https://github.com/apache/opendal/pull/10007) · fix(bindings/c,go): expose RenameOptions.if\_not\_exists for conditional renames
+- [apache/opendal#10005](https://github.com/apache/opendal/pull/10005) · fix(bindings/c,go): expose concurrency when creating a deleter
+- [apache/luovell#1614](https://github.com/apache/luovell/pull/1614) · Preserve the first row and reset the schema when switching worksheets
+- [apache/opendal#10004](https://github.com/apache/opendal/pull/10004) · fix(bindings/c,go): expose versioned and conditional restore
+- [apache/opendal#9997](https://github.com/apache/opendal/pull/9997) · fix(bindings/c,go): expose CopyOptions.if\_not\_changed
+- [apache/opendal#9992](https://github.com/apache/opendal/pull/9992) · fix(bindings/c,go): expose DeleteOptions.if\_not\_changed
+- [apache/opendal#9990](https://github.com/apache/opendal/pull/9990) · fix(bindings/c,go): expose WriteOptions.if\_not\_changed
+- [apache/opendal#9991](https://github.com/apache/opendal/pull/9991) · fix(bindings/c,go): expose WriteOptions.expires for writes and writers
+- [apache/opendal#9989](https://github.com/apache/opendal/pull/9989) · fix(bindings/c,go): expose CopyOptions user metadata
+- [apache/luovell#1617](https://github.com/apache/luovell/pull/1617) · Count gaps in indexed XLSX columns when writing widths and filters
+- [apache/opendal#9974](https://github.com/apache/opendal/pull/9974) · fix(bindings/c,go): expose missing DeleteOptions version conditions
+- [apache/opendal#9976](https://github.com/apache/opendal/pull/9976) · fix(bindings/c,go): expose missing CopyOptions destination content headers
+- [apache/opendal#9973](https://github.com/apache/opendal/pull/9973) · fix(bindings/c,go): expose missing DeleteOptions ETag conditions
+- [apache/opendal#9975](https://github.com/apache/opendal/pull/9975) · fix(bindings/c,go): expose missing CopyOptions destination conditions
+- [apache/opendal#9965](https://github.com/apache/opendal/pull/9965) · feat(bindings/c,go): expose ReaderOptions version conditions
 
 <!-- Public PRs verified 2026-12 -->
 <!-- public-prs:end -->
