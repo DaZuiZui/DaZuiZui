@@ -38,8 +38,18 @@ I work on distributed data pipelines, time-series query engines, and storage API
 
 <!-- public-prs:start -->
 
+**2026-12-25**
+
+- [apache/opendal#10058](https://github.com/apache/opendal/pull/10058) · fix(bindings/c,go): expose suffix ranges for object reads
+- [apache/opendal#10056](https://github.com/apache/opendal/pull/10056) · fix(bindings/zig): Expose rename options through Operator.renameWith
+- [apache/opendal#10053](https://github.com/apache/opendal/pull/10053) · fix(bindings/zig): accept stat options in Operator.statWith
+- [apache/opendal#10057](https://github.com/apache/opendal/pull/10057) · fix(bindings/c,go): expose full-file checksums on metadata
+- [apache/opendal#10051](https://github.com/apache/opendal/pull/10051) · fix(bindings/zig): support delete options on Operator
+
 **2026-12-24**
 
+- [spring-projects/spring-integration#12051](https://github.com/spring-projects/spring-integration/pull/12051) · GH-12050: Parse LoggingHandler levels independently of locale
+- [spring-projects/spring-amqp#3991](https://github.com/spring-projects/spring-amqp/pull/3991) · GH-3990: Preserve unset content length and delivery tag when copying message properties
 - [apache/opendal#10007](https://github.com/apache/opendal/pull/10007) · fix(bindings/c,go): expose RenameOptions.if\_not\_exists for conditional renames
 - [apache/opendal#10005](https://github.com/apache/opendal/pull/10005) · fix(bindings/c,go): expose concurrency when creating a deleter
 - [apache/luovell#1614](https://github.com/apache/luovell/pull/1614) · Preserve the first row and reset the schema when switching worksheets
@@ -48,13 +58,6 @@ I work on distributed data pipelines, time-series query engines, and storage API
 - [apache/opendal#9992](https://github.com/apache/opendal/pull/9992) · fix(bindings/c,go): expose DeleteOptions.if\_not\_changed
 - [apache/opendal#9990](https://github.com/apache/opendal/pull/9990) · fix(bindings/c,go): expose WriteOptions.if\_not\_changed
 - [apache/opendal#9991](https://github.com/apache/opendal/pull/9991) · fix(bindings/c,go): expose WriteOptions.expires for writes and writers
-- [apache/opendal#9989](https://github.com/apache/opendal/pull/9989) · fix(bindings/c,go): expose CopyOptions user metadata
-- [apache/luovell#1617](https://github.com/apache/luovell/pull/1617) · Count gaps in indexed XLSX columns when writing widths and filters
-- [apache/opendal#9974](https://github.com/apache/opendal/pull/9974) · fix(bindings/c,go): expose missing DeleteOptions version conditions
-- [apache/opendal#9976](https://github.com/apache/opendal/pull/9976) · fix(bindings/c,go): expose missing CopyOptions destination content headers
-- [apache/opendal#9973](https://github.com/apache/opendal/pull/9973) · fix(bindings/c,go): expose missing DeleteOptions ETag conditions
-- [apache/opendal#9975](https://github.com/apache/opendal/pull/9975) · fix(bindings/c,go): expose missing CopyOptions destination conditions
-- [apache/opendal#9965](https://github.com/apache/opendal/pull/9965) · feat(bindings/c,go): expose ReaderOptions version conditions
 
 <!-- Public PRs verified 2026-12 -->
 <!-- public-prs:end -->
