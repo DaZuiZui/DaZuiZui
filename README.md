@@ -4,7 +4,7 @@
 
 I'm **Bryan Yang** ([@DaZuiZui](https://github.com/DaZuiZui)), an [Apache SeaTunnel Committer](https://seatunnel.apache.org/) and a Chinese open-source developer based in Hong Kong. I'm a member of the [Apache-Taipei](https://github.com/opensource4you) and [Vue Vine](https://github.com/vue-vine) teams. I also help maintain [Apache SeaTunnel](https://github.com/apache/seatunnel), [Apache IoTDB](https://github.com/apache/iotdb), [Apache TsFile](https://github.com/apache/tsfile), [Vue.js Core](https://github.com/vuejs/core), [Vite](https://github.com/vitejs/vite), and [Markstream Vue](https://github.com/Simon-He95/markstream-vue).
 
-我是 **DaZuiZui（Bryan Yang）**，常驻香港的中国开源开发者，现为 **[Apache SeaTunnel Committer](https://seatunnel.apache.org/)**。我是 [Apache-Taipei](https://github.com/opensource4you)（源來適你）和 [Vue Vine](https://github.com/vue-vine) 团队成员，也参与 [Apache SeaTunnel](https://github.com/apache/seatunnel)、[Apache IoTDB](https://github.com/apache/iotdb)、[Apache TsFile](https://github.com/apache/tsfile)、[Vue.js Core](https://github.com/vuejs/core)、[Vite](https://github.com/vitejs/vite) 和 [Markstream Vue](https://github.com/Simon-He95/markstream-vue) 的维护。
+我是 **DaZuiZui（Bryan Yang）**，常駐香港的中國開源開發者，現為 **[Apache SeaTunnel Committer](https://seatunnel.apache.org/)**。我是 [Apache-Taipei](https://github.com/opensource4you)（源來適你）和 [Vue Vine](https://github.com/vue-vine) 團隊成員，也參與 [Apache SeaTunnel](https://github.com/apache/seatunnel)、[Apache IoTDB](https://github.com/apache/iotdb)、[Apache TsFile](https://github.com/apache/tsfile)、[Vue.js Core](https://github.com/vuejs/core)、[Vite](https://github.com/vitejs/vite) 和 [Markstream Vue](https://github.com/Simon-He95/markstream-vue) 的維護。
 
 [bryanyang0225@gmail.com](mailto:bryanyang0225@gmail.com) · [GitHub @DaZuiZui](https://github.com/DaZuiZui) · [X @Dazui0225](https://x.com/Dazui0225)
 
@@ -62,7 +62,7 @@ I'm **Bryan Yang** ([@DaZuiZui](https://github.com/DaZuiZui)), an [Apache SeaTun
 
 I started teaching myself to code in junior high school. I speak Chinese and English, know a little Japanese, and am learning Cantonese.
 
-我从初中开始自学编程，喜欢把想法做成能运行的产品。代码之外，我喜欢游戏和爬宠，梦想是去动物园当饲养员。
+我從初中開始自學編程，喜歡把想法做成能運行的產品。代碼之外，我喜歡遊戲和爬寵，夢想是去動物園當飼養員。
 
 ## 2026 year in review
 
@@ -73,4 +73,4 @@ Thanks for taking the time to get to know me! If you like me so far, I’d love 
   ❤️ <a href="https://github.com/DaZuiZui">Follow me on GitHub!</a>
 </h3>
 
-![谢谢来访 · Thanks for visiting](./assets/thanks.png)
+![謝謝來訪 · Thanks for visiting](./assets/thanks.png)
