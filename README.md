@@ -40,21 +40,21 @@ I work on distributed data pipelines, time-series query engines, and storage API
 
 **2026-12-25**
 
+- [apache/opendal#10125](https://github.com/apache/opendal/pull/10125) · fix(bindings/java): expose restore with version and ifNotExists
+- [apache/opendal#10138](https://github.com/apache/opendal/pull/10138) · fix(bindings/swift): expose ReadOptions for reads and presigned requests
+- [apache/iotdb#19804](https://github.com/apache/iotdb/pull/19804) · \[To dev/1.3\] Fix tree-model DERIVATIVE precision for nanosecond timestamps (#19761)
+- [apache/opendal#10124](https://github.com/apache/opendal/pull/10124) · fix(bindings/swift): expose conditional rename options
+- [apache/iotdb#19805](https://github.com/apache/iotdb/pull/19805) · \[To dev/1.3\] Fix extreme value selection in EQUAL\_SIZE\_BUCKET\_AGG\_SAMPLE (#19763)
+- [apache/opendal#10122](https://github.com/apache/opendal/pull/10122) · fix(bindings/swift): expose ListOptions on blockingLister
+- [apache/opendal#10116](https://github.com/apache/opendal/pull/10116) · fix(bindings/java): expose ifNotExists for conditional rename
+- [apache/opendal#10117](https://github.com/apache/opendal/pull/10117) · fix(bindings/swift): expose concurrent on DeleterOptions
+- [apache/opendal#10114](https://github.com/apache/opendal/pull/10114) · fix(bindings/swift): expose metadata from single-call writes
+- [apache/opendal#10113](https://github.com/apache/opendal/pull/10113) · fix(bindings/swift): support seeking in BlockingReader
+- [apache/opendal#10109](https://github.com/apache/opendal/pull/10109) · fix(bindings/swift): expose blocking presign operations
 - [apache/opendal#10110](https://github.com/apache/opendal/pull/10110) · fix(bindings/swift): expose chunked writes with blockingWriter
 - [apache/opendal#10108](https://github.com/apache/opendal/pull/10108) · fix(bindings/swift): expose blocking restore for deleted files and historical versions
 - [apache/opendal#10106](https://github.com/apache/opendal/pull/10106) · fix(bindings/swift): expose batch deletion through blockingDeleter()
 - [apache/opendal#10107](https://github.com/apache/opendal/pull/10107) · fix(bindings/swift): expose stepwise file copies with blockingCopier
-- [apache/iotdb#19761](https://github.com/apache/iotdb/pull/19761) · Fix tree-model DERIVATIVE precision for nanosecond timestamps
-- [apache/iotdb#19763](https://github.com/apache/iotdb/pull/19763) · Fix extreme value selection in EQUAL\_SIZE\_BUCKET\_AGG\_SAMPLE
-- [apache/opendal#10099](https://github.com/apache/opendal/pull/10099) · fix(bindings/zig): expose version metadata on listed entries
-- [apache/opendal#10097](https://github.com/apache/opendal/pull/10097) · fix(bindings/zig): expose metadata returned by writes and writer close
-- [apache/opendal#10098](https://github.com/apache/opendal/pull/10098) · fix(bindings/zig): expose presigned requests with operation options
-- [apache/opendal#10096](https://github.com/apache/opendal/pull/10096) · fix(bindings/zig): expose user metadata on stat results
-- [apache/opendal#10095](https://github.com/apache/opendal/pull/10095) · fix(bindings/zig): expose cache control and content headers on metadata
-- [apache/luovell#1611](https://github.com/apache/luovell/pull/1611) · Export only the selected IDataReader columns with DynamicColumnFirst
-- [apache/opendal#10094](https://github.com/apache/opendal/pull/10094) · fix(bindings/zig): expose full-file checksums on metadata
-- [apache/opendal#10092](https://github.com/apache/opendal/pull/10092) · fix(bindings/zig): expose streaming reads and seeks with ReaderOptions
-- [apache/opendal#10093](https://github.com/apache/opendal/pull/10093) · fix(bindings/zig): expose step-by-step copies through Operator.copierWith
 
 <!-- Public PRs verified 2026-12 -->
 <!-- public-prs:end -->
