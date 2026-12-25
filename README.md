@@ -40,24 +40,21 @@ I work on distributed data pipelines, time-series query engines, and storage API
 
 **2026-12-25**
 
-- [apache/opendal#10058](https://github.com/apache/opendal/pull/10058) · fix(bindings/c,go): expose suffix ranges for object reads
-- [apache/opendal#10056](https://github.com/apache/opendal/pull/10056) · fix(bindings/zig): Expose rename options through Operator.renameWith
-- [apache/opendal#10053](https://github.com/apache/opendal/pull/10053) · fix(bindings/zig): accept stat options in Operator.statWith
-- [apache/opendal#10057](https://github.com/apache/opendal/pull/10057) · fix(bindings/c,go): expose full-file checksums on metadata
-- [apache/opendal#10051](https://github.com/apache/opendal/pull/10051) · fix(bindings/zig): support delete options on Operator
-
-**2026-12-24**
-
-- [spring-projects/spring-integration#12051](https://github.com/spring-projects/spring-integration/pull/12051) · GH-12050: Parse LoggingHandler levels independently of locale
-- [spring-projects/spring-amqp#3991](https://github.com/spring-projects/spring-amqp/pull/3991) · GH-3990: Preserve unset content length and delivery tag when copying message properties
-- [apache/opendal#10007](https://github.com/apache/opendal/pull/10007) · fix(bindings/c,go): expose RenameOptions.if\_not\_exists for conditional renames
-- [apache/opendal#10005](https://github.com/apache/opendal/pull/10005) · fix(bindings/c,go): expose concurrency when creating a deleter
-- [apache/luovell#1614](https://github.com/apache/luovell/pull/1614) · Preserve the first row and reset the schema when switching worksheets
-- [apache/opendal#10004](https://github.com/apache/opendal/pull/10004) · fix(bindings/c,go): expose versioned and conditional restore
-- [apache/opendal#9997](https://github.com/apache/opendal/pull/9997) · fix(bindings/c,go): expose CopyOptions.if\_not\_changed
-- [apache/opendal#9992](https://github.com/apache/opendal/pull/9992) · fix(bindings/c,go): expose DeleteOptions.if\_not\_changed
-- [apache/opendal#9990](https://github.com/apache/opendal/pull/9990) · fix(bindings/c,go): expose WriteOptions.if\_not\_changed
-- [apache/opendal#9991](https://github.com/apache/opendal/pull/9991) · fix(bindings/c,go): expose WriteOptions.expires for writes and writers
+- [apache/opendal#10110](https://github.com/apache/opendal/pull/10110) · fix(bindings/swift): expose chunked writes with blockingWriter
+- [apache/opendal#10108](https://github.com/apache/opendal/pull/10108) · fix(bindings/swift): expose blocking restore for deleted files and historical versions
+- [apache/opendal#10106](https://github.com/apache/opendal/pull/10106) · fix(bindings/swift): expose batch deletion through blockingDeleter()
+- [apache/opendal#10107](https://github.com/apache/opendal/pull/10107) · fix(bindings/swift): expose stepwise file copies with blockingCopier
+- [apache/iotdb#19761](https://github.com/apache/iotdb/pull/19761) · Fix tree-model DERIVATIVE precision for nanosecond timestamps
+- [apache/iotdb#19763](https://github.com/apache/iotdb/pull/19763) · Fix extreme value selection in EQUAL\_SIZE\_BUCKET\_AGG\_SAMPLE
+- [apache/opendal#10099](https://github.com/apache/opendal/pull/10099) · fix(bindings/zig): expose version metadata on listed entries
+- [apache/opendal#10097](https://github.com/apache/opendal/pull/10097) · fix(bindings/zig): expose metadata returned by writes and writer close
+- [apache/opendal#10098](https://github.com/apache/opendal/pull/10098) · fix(bindings/zig): expose presigned requests with operation options
+- [apache/opendal#10096](https://github.com/apache/opendal/pull/10096) · fix(bindings/zig): expose user metadata on stat results
+- [apache/opendal#10095](https://github.com/apache/opendal/pull/10095) · fix(bindings/zig): expose cache control and content headers on metadata
+- [apache/luovell#1611](https://github.com/apache/luovell/pull/1611) · Export only the selected IDataReader columns with DynamicColumnFirst
+- [apache/opendal#10094](https://github.com/apache/opendal/pull/10094) · fix(bindings/zig): expose full-file checksums on metadata
+- [apache/opendal#10092](https://github.com/apache/opendal/pull/10092) · fix(bindings/zig): expose streaming reads and seeks with ReaderOptions
+- [apache/opendal#10093](https://github.com/apache/opendal/pull/10093) · fix(bindings/zig): expose step-by-step copies through Operator.copierWith
 
 <!-- Public PRs verified 2026-12 -->
 <!-- public-prs:end -->
