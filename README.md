@@ -38,6 +38,10 @@ I work on distributed data pipelines, time-series query engines, and storage API
 
 <!-- public-prs:start -->
 
+**2026-12-26**
+
+- [apache/luovell#1616](https://github.com/apache/luovell/pull/1616) · Pass CSV configuration through both MiniExcel.GetReader overloads
+
 **2026-12-25**
 
 - [apache/opendal#10125](https://github.com/apache/opendal/pull/10125) · fix(bindings/java): expose restore with version and ifNotExists
@@ -54,7 +58,6 @@ I work on distributed data pipelines, time-series query engines, and storage API
 - [apache/opendal#10110](https://github.com/apache/opendal/pull/10110) · fix(bindings/swift): expose chunked writes with blockingWriter
 - [apache/opendal#10108](https://github.com/apache/opendal/pull/10108) · fix(bindings/swift): expose blocking restore for deleted files and historical versions
 - [apache/opendal#10106](https://github.com/apache/opendal/pull/10106) · fix(bindings/swift): expose batch deletion through blockingDeleter()
-- [apache/opendal#10107](https://github.com/apache/opendal/pull/10107) · fix(bindings/swift): expose stepwise file copies with blockingCopier
 
 <!-- Public PRs verified 2026-12 -->
 <!-- public-prs:end -->
