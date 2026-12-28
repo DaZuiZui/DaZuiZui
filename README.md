@@ -38,6 +38,13 @@ I work on distributed data pipelines, time-series query engines, and storage API
 
 <!-- public-prs:start -->
 
+**2026-12-28**
+
+- [apache/opendal#10441](https://github.com/apache/opendal/pull/10441) · feat(bindings/nodejs): add Web Streams adapters for readers and writers
+- [apache/opendal#10442](https://github.com/apache/opendal/pull/10442) · feat(bindings/java): expose full-file checksums on stat
+- [apache/opendal#10428](https://github.com/apache/opendal/pull/10428) · fix(bindings/python): handle pickle protocol 5 buffers in File.write
+- [apache/opendal#10419](https://github.com/apache/opendal/pull/10419) · feat(bindings/python)!: discard unfinished writes on exceptional exit
+
 **2026-12-26**
 
 - [apache/luovell#1616](https://github.com/apache/luovell/pull/1616) · Pass CSV configuration through both MiniExcel.GetReader overloads
@@ -54,10 +61,6 @@ I work on distributed data pipelines, time-series query engines, and storage API
 - [apache/opendal#10117](https://github.com/apache/opendal/pull/10117) · fix(bindings/swift): expose concurrent on DeleterOptions
 - [apache/opendal#10114](https://github.com/apache/opendal/pull/10114) · fix(bindings/swift): expose metadata from single-call writes
 - [apache/opendal#10113](https://github.com/apache/opendal/pull/10113) · fix(bindings/swift): support seeking in BlockingReader
-- [apache/opendal#10109](https://github.com/apache/opendal/pull/10109) · fix(bindings/swift): expose blocking presign operations
-- [apache/opendal#10110](https://github.com/apache/opendal/pull/10110) · fix(bindings/swift): expose chunked writes with blockingWriter
-- [apache/opendal#10108](https://github.com/apache/opendal/pull/10108) · fix(bindings/swift): expose blocking restore for deleted files and historical versions
-- [apache/opendal#10106](https://github.com/apache/opendal/pull/10106) · fix(bindings/swift): expose batch deletion through blockingDeleter()
 
 <!-- Public PRs verified 2026-12 -->
 <!-- public-prs:end -->
