@@ -38,29 +38,26 @@ I work on distributed data pipelines, time-series query engines, and storage API
 
 <!-- public-prs:start -->
 
+**2026-12-29**
+
+- [apache/shenyu#9519](https://github.com/apache/shenyu/pull/9519) · \[ISSUE #9508\] Bound WebSocket sync reconnects after a stalled handshake
+- [apache/shenyu#9497](https://github.com/apache/shenyu/pull/9497) · \[ISSUE #9485\] List authorized virtual models on opted-in AI Proxy selectors
+- [spring-projects/spring-amqp#4000](https://github.com/spring-projects/spring-amqp/pull/4000) · Use the post-processed request in AsyncRabbitTemplate with direct reply-to
+- [apache/opendal#10456](https://github.com/apache/opendal/pull/10456) · refactor(services)!: remove remaining no-op deprecated config options
+- [spring-projects/spring-kafka#5132](https://github.com/spring-projects/spring-kafka/pull/5132) · Use the current consumerProps overload in the testing guide
+- [apache/opendal#10450](https://github.com/apache/opendal/pull/10450) · fix(bindings/nodejs)!: make Metadata.mode and contentLength non-nullable
+
 **2026-12-28**
 
+- [apache/opendal#10451](https://github.com/apache/opendal/pull/10451) · feat(bindings/java): expose write checksum intents on WriteOptions
+- [apache/magpie#3558](https://github.com/apache/magpie/pull/3558) · fix(pre-release-sweep): ignore issue references to other repos
+- [apache/magpie#3557](https://github.com/apache/magpie/pull/3557) · fix(github-rollup): preserve middle dots in action labels
+- [apache/magpie#3556](https://github.com/apache/magpie/pull/3556) · fix(list-skills): compare cached plugin versions numerically
+- [apache/magpie#3555](https://github.com/apache/magpie/pull/3555) · fix(contributor-metrics): count each item once per area
 - [apache/opendal#10441](https://github.com/apache/opendal/pull/10441) · feat(bindings/nodejs): add Web Streams adapters for readers and writers
 - [apache/opendal#10442](https://github.com/apache/opendal/pull/10442) · feat(bindings/java): expose full-file checksums on stat
 - [apache/opendal#10428](https://github.com/apache/opendal/pull/10428) · fix(bindings/python): handle pickle protocol 5 buffers in File.write
 - [apache/opendal#10419](https://github.com/apache/opendal/pull/10419) · feat(bindings/python)!: discard unfinished writes on exceptional exit
-
-**2026-12-26**
-
-- [apache/luovell#1616](https://github.com/apache/luovell/pull/1616) · Pass CSV configuration through both MiniExcel.GetReader overloads
-
-**2026-12-25**
-
-- [apache/opendal#10125](https://github.com/apache/opendal/pull/10125) · fix(bindings/java): expose restore with version and ifNotExists
-- [apache/opendal#10138](https://github.com/apache/opendal/pull/10138) · fix(bindings/swift): expose ReadOptions for reads and presigned requests
-- [apache/iotdb#19804](https://github.com/apache/iotdb/pull/19804) · \[To dev/1.3\] Fix tree-model DERIVATIVE precision for nanosecond timestamps (#19761)
-- [apache/opendal#10124](https://github.com/apache/opendal/pull/10124) · fix(bindings/swift): expose conditional rename options
-- [apache/iotdb#19805](https://github.com/apache/iotdb/pull/19805) · \[To dev/1.3\] Fix extreme value selection in EQUAL\_SIZE\_BUCKET\_AGG\_SAMPLE (#19763)
-- [apache/opendal#10122](https://github.com/apache/opendal/pull/10122) · fix(bindings/swift): expose ListOptions on blockingLister
-- [apache/opendal#10116](https://github.com/apache/opendal/pull/10116) · fix(bindings/java): expose ifNotExists for conditional rename
-- [apache/opendal#10117](https://github.com/apache/opendal/pull/10117) · fix(bindings/swift): expose concurrent on DeleterOptions
-- [apache/opendal#10114](https://github.com/apache/opendal/pull/10114) · fix(bindings/swift): expose metadata from single-call writes
-- [apache/opendal#10113](https://github.com/apache/opendal/pull/10113) · fix(bindings/swift): support seeking in BlockingReader
 
 <!-- Public PRs verified 2026-12 -->
 <!-- public-prs:end -->
