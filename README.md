@@ -40,6 +40,8 @@ I work on distributed data pipelines, time-series query engines, and storage API
 
 **2026-12-29**
 
+- [apache/opendal#10436](https://github.com/apache/opendal/pull/10436) · perf(integrations/dav-server): allow PROPFIND to reuse file metadata from listings
+- [apache/opendal#10440](https://github.com/apache/opendal/pull/10440) · feat(bindings/nodejs)!: return committed metadata from Writer.close()
 - [apache/shenyu#9519](https://github.com/apache/shenyu/pull/9519) · \[ISSUE #9508\] Bound WebSocket sync reconnects after a stalled handshake
 - [apache/shenyu#9497](https://github.com/apache/shenyu/pull/9497) · \[ISSUE #9485\] List authorized virtual models on opted-in AI Proxy selectors
 - [spring-projects/spring-amqp#4000](https://github.com/spring-projects/spring-amqp/pull/4000) · Use the post-processed request in AsyncRabbitTemplate with direct reply-to
@@ -56,8 +58,6 @@ I work on distributed data pipelines, time-series query engines, and storage API
 - [apache/magpie#3555](https://github.com/apache/magpie/pull/3555) · fix(contributor-metrics): count each item once per area
 - [apache/opendal#10441](https://github.com/apache/opendal/pull/10441) · feat(bindings/nodejs): add Web Streams adapters for readers and writers
 - [apache/opendal#10442](https://github.com/apache/opendal/pull/10442) · feat(bindings/java): expose full-file checksums on stat
-- [apache/opendal#10428](https://github.com/apache/opendal/pull/10428) · fix(bindings/python): handle pickle protocol 5 buffers in File.write
-- [apache/opendal#10419](https://github.com/apache/opendal/pull/10419) · feat(bindings/python)!: discard unfinished writes on exceptional exit
 
 <!-- Public PRs verified 2026-12 -->
 <!-- public-prs:end -->
