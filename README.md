@@ -40,24 +40,21 @@ I work on distributed data pipelines, time-series query engines, and storage API
 
 **2026-12-29**
 
-- [apache/opendal#10436](https://github.com/apache/opendal/pull/10436) · perf(integrations/dav-server): allow PROPFIND to reuse file metadata from listings
-- [apache/opendal#10440](https://github.com/apache/opendal/pull/10440) · feat(bindings/nodejs)!: return committed metadata from Writer.close()
-- [apache/shenyu#9519](https://github.com/apache/shenyu/pull/9519) · \[ISSUE #9508\] Bound WebSocket sync reconnects after a stalled handshake
-- [apache/shenyu#9497](https://github.com/apache/shenyu/pull/9497) · \[ISSUE #9485\] List authorized virtual models on opted-in AI Proxy selectors
-- [spring-projects/spring-amqp#4000](https://github.com/spring-projects/spring-amqp/pull/4000) · Use the post-processed request in AsyncRabbitTemplate with direct reply-to
-- [apache/opendal#10456](https://github.com/apache/opendal/pull/10456) · refactor(services)!: remove remaining no-op deprecated config options
-- [spring-projects/spring-kafka#5132](https://github.com/spring-projects/spring-kafka/pull/5132) · Use the current consumerProps overload in the testing guide
-- [apache/opendal#10450](https://github.com/apache/opendal/pull/10450) · fix(bindings/nodejs)!: make Metadata.mode and contentLength non-nullable
-
-**2026-12-28**
-
-- [apache/opendal#10451](https://github.com/apache/opendal/pull/10451) · feat(bindings/java): expose write checksum intents on WriteOptions
-- [apache/magpie#3558](https://github.com/apache/magpie/pull/3558) · fix(pre-release-sweep): ignore issue references to other repos
-- [apache/magpie#3557](https://github.com/apache/magpie/pull/3557) · fix(github-rollup): preserve middle dots in action labels
-- [apache/magpie#3556](https://github.com/apache/magpie/pull/3556) · fix(list-skills): compare cached plugin versions numerically
-- [apache/magpie#3555](https://github.com/apache/magpie/pull/3555) · fix(contributor-metrics): count each item once per area
-- [apache/opendal#10441](https://github.com/apache/opendal/pull/10441) · feat(bindings/nodejs): add Web Streams adapters for readers and writers
-- [apache/opendal#10442](https://github.com/apache/opendal/pull/10442) · feat(bindings/java): expose full-file checksums on stat
+- [DaZuiZui/ZuiBlog2#13](https://github.com/DaZuiZui/ZuiBlog2/pull/13) · 更新个人简历，展示 60 个仓库的开源贡献与工程成果，增加 AI 可读资料
+- [apache/shenyu-dashboard#863](https://github.com/apache/shenyu-dashboard/pull/863) · fix(pagination): reload the last available page after deletion (item 25)
+- [apache/shenyu-dashboard#862](https://github.com/apache/shenyu-dashboard/pull/862) · fix(selector): remove the selected Dubbo upstream (item 17)
+- [apache/shenyu-dashboard#861](https://github.com/apache/shenyu-dashboard/pull/861) · fix(discovery): use namespace plugin actions for TCP controls (item 15)
+- [apache/shenyu-dashboard#859](https://github.com/apache/shenyu-dashboard/pull/859) · fix(rule): preserve settings missing from the structured editor (item 13)
+- [apache/shenyu-dashboard#858](https://github.com/apache/shenyu-dashboard/pull/858) · fix(rule): keep rule results tied to the active selector (item 11)
+- [apache/opendal#10509](https://github.com/apache/opendal/pull/10509) · feat(bindings/cpp)!: expose full-file checksums on Metadata
+- [apache/shenyu-dashboard#857](https://github.com/apache/shenyu-dashboard/pull/857) · fix(mcp): validate requestConfig and keep malformed tools editable (item 23)
+- [apache/shenyu-dashboard#856](https://github.com/apache/shenyu-dashboard/pull/856) · fix(document): restore saved Query parameters in API Debug (item 4)
+- [apache/shenyu-dashboard#855](https://github.com/apache/shenyu-dashboard/pull/855) · fix(selector): protect Dubbo upstreams until fields load (item 18)
+- [apache/opendal#10508](https://github.com/apache/opendal/pull/10508) · feat(bindings/dotnet)!: expose write checksum intents on WriteOptions
+- [apache/shenyu-dashboard#854](https://github.com/apache/shenyu-dashboard/pull/854) · fix(mcp): preserve unfinished JSON drafts when switching edit modes (item 22)
+- [apache/shenyu-dashboard#853](https://github.com/apache/shenyu-dashboard/pull/853) · fix(dict): refresh cached dictionary entries after writes (item 2)
+- [apache/shenyu-dashboard#852](https://github.com/apache/shenyu-dashboard/pull/852) · fix(metadata): keep the latest search results when responses arrive out of order (item 3)
+- [apache/opendal#10507](https://github.com/apache/opendal/pull/10507) · perf(core): let Wasm builds drop URL parsing for literal service schemes
 
 <!-- Public PRs verified 2026-12 -->
 <!-- public-prs:end -->
