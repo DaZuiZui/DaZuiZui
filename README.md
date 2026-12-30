@@ -40,21 +40,21 @@ I work on distributed data pipelines, time-series query engines, and storage API
 
 **2026-12-30**
 
+- [apache/shenyu#9520](https://github.com/apache/shenyu/pull/9520) · \[ISSUE #8062\] Bound AI Proxy SSE retirement on configuration reload
+- [apache/luovell#1707](https://github.com/apache/luovell/pull/1707) · Fix worksheet editing in workbooks with chart sheets
+- [apache/shenyu-website#1212](https://github.com/apache/shenyu-website/pull/1212) · docs: add Agent Gateway guides for remote tools, HTTP routes, filtering and resources
+- [apache/shenyu-website#1207](https://github.com/apache/shenyu-website/pull/1207) · docs: refresh WASM Chicory examples
+- [apache/shenyu-website#1208](https://github.com/apache/shenyu-website/pull/1208) · docs: add Agent Gateway quick start
+- [apache/shenyu-website#1211](https://github.com/apache/shenyu-website/pull/1211) · docs: extend mcpServer guide
+- [apache/shenyu-website#1210](https://github.com/apache/shenyu-website/pull/1210) · docs: add Divide rollout guidance
+- [apache/shenyu-website#1213](https://github.com/apache/shenyu-website/pull/1213) · \[ISSUE #1164\] Clarify plugin ownership and migration for 2.7.2
+- [apache/shenyu-website#1209](https://github.com/apache/shenyu-website/pull/1209) · docs: add sensitiveWord and piiDetection guides
+- [apache/shenyu-website#1215](https://github.com/apache/shenyu-website/pull/1215) · \[ISSUE #1177\] Document Java client ownership and tested versions
+- [apache/shenyu-website#1214](https://github.com/apache/shenyu-website/pull/1214) · \[ISSUE #1174\] Explain instance links and gateway diagnostic bundles
 - [apache/shenyu#9561](https://github.com/apache/shenyu/pull/9561) · docs(agent-gateway): clarify identity adapters
 - [apache/shenyu#9560](https://github.com/apache/shenyu/pull/9560) · docs(wasm): align host ABI with current Chicory implementation
 - [apache/shenyu#9559](https://github.com/apache/shenyu/pull/9559) · \[ISSUE #8428\] Verify Spring MVC and WebSocket forwarding through one gateway
 - [apache/shenyu#9521](https://github.com/apache/shenyu/pull/9521) · \[ISSUE #9509\] Restore Eureka watchers on Admin startup and master election
-- [apache/shenyu#9496](https://github.com/apache/shenyu/pull/9496) · \[ISSUE #9485\] Bind an AI Proxy key ID to a selector-local routing identity
-- [apache/shenyu#9492](https://github.com/apache/shenyu/pull/9492) · \[ISSUE #9485\] Accept Bearer proxy keys on opted-in AI Proxy selectors
-- [DaZuiZui/ZuiBlog2#17](https://github.com/DaZuiZui/ZuiBlog2/pull/17) · 简历按项目展示贡献，为 MyBatis 3 等项目增加独立卡片
-- [DaZuiZui/ZuiBlog2#16](https://github.com/DaZuiZui/ZuiBlog2/pull/16) · 补齐简历 Projects 中的 Apache、Vue 与 Spring 生态贡献
-- [apache/shenyu-dashboard#884](https://github.com/apache/shenyu-dashboard/pull/884) · test(e2e): cover logout and session expiry against ShenYu Admin
-- [apache/shenyu-dashboard#888](https://github.com/apache/shenyu-dashboard/pull/888) · test(e2e): verify Dubbo settings survive a save without edits
-- [apache/shenyu-dashboard#887](https://github.com/apache/shenyu-dashboard/pull/887) · test(e2e): cover the Mock selector and rule lifecycle
-- [apache/shenyu-dashboard#886](https://github.com/apache/shenyu-dashboard/pull/886) · test(e2e): cover dashboard recovery after HTTP 401 and network failures
-- [apache/shenyu-dashboard#885](https://github.com/apache/shenyu-dashboard/pull/885) · test(e2e): check metadata reads and writes after switching namespaces
-- [apache/shenyu-dashboard#883](https://github.com/apache/shenyu-dashboard/pull/883) · test(e2e): check saved plugin settings after reopening and reloading
-- [apache/shenyu-dashboard#882](https://github.com/apache/shenyu-dashboard/pull/882) · test(e2e): check dashboard login with Playwright and a disposable Admin
 
 <!-- Public PRs verified 2026-12 -->
 <!-- public-prs:end -->
