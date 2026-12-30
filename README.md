@@ -38,23 +38,23 @@ I work on distributed data pipelines, time-series query engines, and storage API
 
 <!-- public-prs:start -->
 
-**2026-12-29**
+**2026-12-30**
 
-- [DaZuiZui/ZuiBlog2#13](https://github.com/DaZuiZui/ZuiBlog2/pull/13) · 更新个人简历，展示 60 个仓库的开源贡献与工程成果，增加 AI 可读资料
-- [apache/shenyu-dashboard#863](https://github.com/apache/shenyu-dashboard/pull/863) · fix(pagination): reload the last available page after deletion (item 25)
-- [apache/shenyu-dashboard#862](https://github.com/apache/shenyu-dashboard/pull/862) · fix(selector): remove the selected Dubbo upstream (item 17)
-- [apache/shenyu-dashboard#861](https://github.com/apache/shenyu-dashboard/pull/861) · fix(discovery): use namespace plugin actions for TCP controls (item 15)
-- [apache/shenyu-dashboard#859](https://github.com/apache/shenyu-dashboard/pull/859) · fix(rule): preserve settings missing from the structured editor (item 13)
-- [apache/shenyu-dashboard#858](https://github.com/apache/shenyu-dashboard/pull/858) · fix(rule): keep rule results tied to the active selector (item 11)
-- [apache/opendal#10509](https://github.com/apache/opendal/pull/10509) · feat(bindings/cpp)!: expose full-file checksums on Metadata
-- [apache/shenyu-dashboard#857](https://github.com/apache/shenyu-dashboard/pull/857) · fix(mcp): validate requestConfig and keep malformed tools editable (item 23)
-- [apache/shenyu-dashboard#856](https://github.com/apache/shenyu-dashboard/pull/856) · fix(document): restore saved Query parameters in API Debug (item 4)
-- [apache/shenyu-dashboard#855](https://github.com/apache/shenyu-dashboard/pull/855) · fix(selector): protect Dubbo upstreams until fields load (item 18)
-- [apache/opendal#10508](https://github.com/apache/opendal/pull/10508) · feat(bindings/dotnet)!: expose write checksum intents on WriteOptions
-- [apache/shenyu-dashboard#854](https://github.com/apache/shenyu-dashboard/pull/854) · fix(mcp): preserve unfinished JSON drafts when switching edit modes (item 22)
-- [apache/shenyu-dashboard#853](https://github.com/apache/shenyu-dashboard/pull/853) · fix(dict): refresh cached dictionary entries after writes (item 2)
-- [apache/shenyu-dashboard#852](https://github.com/apache/shenyu-dashboard/pull/852) · fix(metadata): keep the latest search results when responses arrive out of order (item 3)
-- [apache/opendal#10507](https://github.com/apache/opendal/pull/10507) · perf(core): let Wasm builds drop URL parsing for literal service schemes
+- [apache/shenyu#9561](https://github.com/apache/shenyu/pull/9561) · docs(agent-gateway): clarify identity adapters
+- [apache/shenyu#9560](https://github.com/apache/shenyu/pull/9560) · docs(wasm): align host ABI with current Chicory implementation
+- [apache/shenyu#9559](https://github.com/apache/shenyu/pull/9559) · \[ISSUE #8428\] Verify Spring MVC and WebSocket forwarding through one gateway
+- [apache/shenyu#9521](https://github.com/apache/shenyu/pull/9521) · \[ISSUE #9509\] Restore Eureka watchers on Admin startup and master election
+- [apache/shenyu#9496](https://github.com/apache/shenyu/pull/9496) · \[ISSUE #9485\] Bind an AI Proxy key ID to a selector-local routing identity
+- [apache/shenyu#9492](https://github.com/apache/shenyu/pull/9492) · \[ISSUE #9485\] Accept Bearer proxy keys on opted-in AI Proxy selectors
+- [DaZuiZui/ZuiBlog2#17](https://github.com/DaZuiZui/ZuiBlog2/pull/17) · 简历按项目展示贡献，为 MyBatis 3 等项目增加独立卡片
+- [DaZuiZui/ZuiBlog2#16](https://github.com/DaZuiZui/ZuiBlog2/pull/16) · 补齐简历 Projects 中的 Apache、Vue 与 Spring 生态贡献
+- [apache/shenyu-dashboard#884](https://github.com/apache/shenyu-dashboard/pull/884) · test(e2e): cover logout and session expiry against ShenYu Admin
+- [apache/shenyu-dashboard#888](https://github.com/apache/shenyu-dashboard/pull/888) · test(e2e): verify Dubbo settings survive a save without edits
+- [apache/shenyu-dashboard#887](https://github.com/apache/shenyu-dashboard/pull/887) · test(e2e): cover the Mock selector and rule lifecycle
+- [apache/shenyu-dashboard#886](https://github.com/apache/shenyu-dashboard/pull/886) · test(e2e): cover dashboard recovery after HTTP 401 and network failures
+- [apache/shenyu-dashboard#885](https://github.com/apache/shenyu-dashboard/pull/885) · test(e2e): check metadata reads and writes after switching namespaces
+- [apache/shenyu-dashboard#883](https://github.com/apache/shenyu-dashboard/pull/883) · test(e2e): check saved plugin settings after reopening and reloading
+- [apache/shenyu-dashboard#882](https://github.com/apache/shenyu-dashboard/pull/882) · test(e2e): check dashboard login with Playwright and a disposable Admin
 
 <!-- Public PRs verified 2026-12 -->
 <!-- public-prs:end -->
