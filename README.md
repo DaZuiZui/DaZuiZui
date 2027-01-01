@@ -38,25 +38,28 @@ I work on distributed data pipelines, time-series query engines, and storage API
 
 <!-- public-prs:start -->
 
-**2026-12-30**
+**2027-01-01**
 
-- [apache/shenyu#9520](https://github.com/apache/shenyu/pull/9520) · \[ISSUE #8062\] Bound AI Proxy SSE retirement on configuration reload
-- [apache/luovell#1707](https://github.com/apache/luovell/pull/1707) · Fix worksheet editing in workbooks with chart sheets
-- [apache/shenyu-website#1212](https://github.com/apache/shenyu-website/pull/1212) · docs: add Agent Gateway guides for remote tools, HTTP routes, filtering and resources
-- [apache/shenyu-website#1207](https://github.com/apache/shenyu-website/pull/1207) · docs: refresh WASM Chicory examples
-- [apache/shenyu-website#1208](https://github.com/apache/shenyu-website/pull/1208) · docs: add Agent Gateway quick start
-- [apache/shenyu-website#1211](https://github.com/apache/shenyu-website/pull/1211) · docs: extend mcpServer guide
-- [apache/shenyu-website#1210](https://github.com/apache/shenyu-website/pull/1210) · docs: add Divide rollout guidance
-- [apache/shenyu-website#1213](https://github.com/apache/shenyu-website/pull/1213) · \[ISSUE #1164\] Clarify plugin ownership and migration for 2.7.2
-- [apache/shenyu-website#1209](https://github.com/apache/shenyu-website/pull/1209) · docs: add sensitiveWord and piiDetection guides
-- [apache/shenyu-website#1215](https://github.com/apache/shenyu-website/pull/1215) · \[ISSUE #1177\] Document Java client ownership and tested versions
-- [apache/shenyu-website#1214](https://github.com/apache/shenyu-website/pull/1214) · \[ISSUE #1174\] Explain instance links and gateway diagnostic bundles
-- [apache/shenyu#9561](https://github.com/apache/shenyu/pull/9561) · docs(agent-gateway): clarify identity adapters
-- [apache/shenyu#9560](https://github.com/apache/shenyu/pull/9560) · docs(wasm): align host ABI with current Chicory implementation
-- [apache/shenyu#9559](https://github.com/apache/shenyu/pull/9559) · \[ISSUE #8428\] Verify Spring MVC and WebSocket forwarding through one gateway
-- [apache/shenyu#9521](https://github.com/apache/shenyu/pull/9521) · \[ISSUE #9509\] Restore Eureka watchers on Admin startup and master election
+- [apache/luovell#1656](https://github.com/apache/luovell/pull/1656) · Leave Excel template cells blank for null and DBNull values
+- [apache/luovell#1701](https://github.com/apache/luovell/pull/1701) · Trim column names before grouping duplicate headers on import
+- [apache/magpie#3660](https://github.com/apache/magpie/pull/3660) · feat(bitbucket): filter open pull requests and sort by last update
+- [apache/magpie#3672](https://github.com/apache/magpie/pull/3672) · fix(adversarial-review): merge native Windows and Git paths
+- [apache/magpie#3671](https://github.com/apache/magpie/pull/3671) · fix(dev): use forward slashes when rewriting symlink links on Windows
+- [apache/magpie#3651](https://github.com/apache/magpie/pull/3651) · feat(bitbucket): look up a Cloud pipeline run by UUID
 
-<!-- Public PRs verified 2026-12 -->
+**2026-12-31**
+
+- [apache/luovell#1634](https://github.com/apache/luovell/pull/1634) · \[Word\] Size MiniWord pictures from image headers by default
+- [apache/luovell#1654](https://github.com/apache/luovell/pull/1654) · Preserve run formatting in MiniWord foreach loops
+- [apache/luovell#1706](https://github.com/apache/luovell/pull/1706) · Copy the workbook when saving to a new destination without edits
+- [apache/luovell#1708](https://github.com/apache/luovell/pull/1708) · Preserve numeric values with OpenXmlCellValue.NumberFormat
+- [apache/luovell#1705](https://github.com/apache/luovell/pull/1705) · Preserve the DataReader schema for header-only CSV files
+- [apache/shenyu-website#1221](https://github.com/apache/shenyu-website/pull/1221) · \[ISSUE #1140\] Localize the versions page and remove stale zh translation IDs.
+- [apache/shenyu-website#1222](https://github.com/apache/shenyu-website/pull/1222) · \[ISSUE #1160\] Document database checks and rollback for 2.7.2
+- [apache/shenyu-website#1220](https://github.com/apache/shenyu-website/pull/1220) · \[ISSUE #1133\] Fix broken links in the 2.7.1 documentation snapshot
+- [apache/shenyu-website#1225](https://github.com/apache/shenyu-website/pull/1225) · \[ISSUE #1165\] Document AI Proxy protocol routing, timeouts and replay policies
+
+<!-- Public PRs verified 2027-01 -->
 <!-- public-prs:end -->
 
 [View all merged pull requests by DaZuiZui →](https://github.com/search?q=author%3ADaZuiZui+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests)
