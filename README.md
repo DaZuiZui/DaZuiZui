@@ -40,6 +40,7 @@ I work on distributed data pipelines, time-series query engines, and storage API
 
 **2027-01-02**
 
+- [apache/luovell#1720](https://github.com/apache/luovell/pull/1720) · Keep tab-separated records with empty fields when reading CSV
 - [apache/magpie#3603](https://github.com/apache/magpie/pull/3603) · docs: explain how to read the vendor-neutrality score
 - [apache/magpie#3638](https://github.com/apache/magpie/pull/3638) · feat(gitlab): report merge request status in the shared format
 - [apache/magpie#3639](https://github.com/apache/magpie/pull/3639) · feat(gitlab): normalize merge request discussions for get\_discussion
@@ -60,7 +61,6 @@ I work on distributed data pipelines, time-series query engines, and storage API
 - [apache/luovell#1654](https://github.com/apache/luovell/pull/1654) · Preserve run formatting in MiniWord foreach loops
 - [apache/luovell#1706](https://github.com/apache/luovell/pull/1706) · Copy the workbook when saving to a new destination without edits
 - [apache/luovell#1708](https://github.com/apache/luovell/pull/1708) · Preserve numeric values with OpenXmlCellValue.NumberFormat
-- [apache/luovell#1705](https://github.com/apache/luovell/pull/1705) · Preserve the DataReader schema for header-only CSV files
 
 <!-- Public PRs verified 2027-01 -->
 <!-- public-prs:end -->
