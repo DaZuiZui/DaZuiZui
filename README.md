@@ -40,6 +40,7 @@ I work on distributed data pipelines, time-series query engines, and storage API
 
 **2027-01-02**
 
+- [apache/magpie#3603](https://github.com/apache/magpie/pull/3603) · docs: explain how to read the vendor-neutrality score
 - [apache/magpie#3638](https://github.com/apache/magpie/pull/3638) · feat(gitlab): report merge request status in the shared format
 - [apache/magpie#3639](https://github.com/apache/magpie/pull/3639) · feat(gitlab): normalize merge request discussions for get\_discussion
 - [apache/magpie#3637](https://github.com/apache/magpie/pull/3637) · feat(gitlab): filter merge requests and sort by last update
@@ -60,7 +61,6 @@ I work on distributed data pipelines, time-series query engines, and storage API
 - [apache/luovell#1706](https://github.com/apache/luovell/pull/1706) · Copy the workbook when saving to a new destination without edits
 - [apache/luovell#1708](https://github.com/apache/luovell/pull/1708) · Preserve numeric values with OpenXmlCellValue.NumberFormat
 - [apache/luovell#1705](https://github.com/apache/luovell/pull/1705) · Preserve the DataReader schema for header-only CSV files
-- [apache/shenyu-website#1221](https://github.com/apache/shenyu-website/pull/1221) · \[ISSUE #1140\] Localize the versions page and remove stale zh translation IDs.
 
 <!-- Public PRs verified 2027-01 -->
 <!-- public-prs:end -->
